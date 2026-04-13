@@ -1,0 +1,992 @@
+[
+  {
+    "question": "According to the passage, what is stated about \"David Silver, Julian Schrittwieser, Karen Simonyan, Ioannis\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2304.02381v2_0044"
+    ],
+    "reference_answer": "David Silver, Julian Schrittwieser, Karen Simonyan, Ioannis Antonoglou, Aja Huang, Arthur Guez, Thomas Hubert, Lucas Baker, Matthew Lai, Adrian Bolton, et al",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2304.02381v2.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"gerçekleştirildiği ikinci aşamanın çalışma grubunu yine\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W3110370044_0071"
+    ],
+    "reference_answer": "gerçekleştirildiği ikinci aşamanın çalışma grubunu yine internet üzerinden çalışmaya katılan 4-11 yaş grubu velisi 213 gönüllü anne-baba oluşturmaktadır",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W3110370044.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"For learners with training complexity linear in\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2201.12150v2_0282"
+    ],
+    "reference_answer": "For learners with training complexity linear in the number of observations, it will often be more expensive than evaluating a learner’s performance on the complete dataset",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2201.12150v2.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Tablo 4 incelendiğinde “doğa olayı”\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2589791746_0074"
+    ],
+    "reference_answer": "Tablo 4 incelendiğinde “doğa olayı” kategorisinin toplam 6 metafor ve 8 öğrenci (% 5.2) şeklinde oluştuğu görülmektedir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2589791746.pdf"
+  },
+  {
+    "question": "Parcaya gore \"e-uluslararası eğitim araştırmaları dergisi\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3148469594_0117"
+    ],
+    "reference_answer": "e-uluslararası eğitim araştırmaları dergisi, Cilt: 12, Sayı: 1, 2021, ss",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3148469594.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"In recent competitions such as the podcast\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2210.09877v1_0013"
+    ],
+    "reference_answer": "In recent competitions such as the podcast segment retrieval challenge, the queries used were accompanied by a small description that provided the contextual information about the query itself",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2210.09877v1.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Buna göre araştırmaya katılan\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3093950126_0056"
+    ],
+    "reference_answer": "Buna göre araştırmaya katılan öğretim elemanlarının %60,5’i kadın iken, %39,5’i erkektir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3093950126.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Tüm bunların aksine helikopter para kapsamında yapılacak\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3035409933_0057"
+    ],
+    "reference_answer": "Tüm bunların aksine helikopter para kapsamında yapılacak parasal genişlemenin kamusal genişleme ile (örneğin vergi indirimi) desteklenmemesi yönünde görüşü olan araştırmacılarda mevcuttur (Dowd, 2018: s",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3035409933.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Our Contrastive-1 submission includes all\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2109.15120v1_0046"
+    ],
+    "reference_answer": "Our Contrastive-1 submission includes all features, including PMI, while Contrastive-2 includes all features, excluding PMI",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2109.15120v1.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Kraft ve Kraft 14 1947-1974 döneminde ABD’de\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2573706094_0035"
+    ],
+    "reference_answer": "Kraft ve Kraft 14 1947-1974 döneminde ABD’de Sims nedensellik yöntemi ile ekonomik büyümeden enerji tüketimine doğru tek yönlü bir nedensellik ilişkisi bulmuştur",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2573706094.pdf"
+  },
+  {
+    "question": "What is The output probability of the word?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1606.06137v1_0024"
+    ],
+    "reference_answer": "denoted as p(wj i )",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1606.06137v1.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Lexrank: Graph-based lexical centrality\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2509.20461v1_0113"
+    ],
+    "reference_answer": "Lexrank: Graph-based lexical centrality as salience in text summarization",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2509.20461v1.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Mesela, Nuruosmaniye Camii temeli\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4206634150_0429"
+    ],
+    "reference_answer": "Mesela, Nuruosmaniye Camii temeli müneccimler taraf~ndan seçilen bir e~ref-i saatte at~lm~~t~r353",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4206634150.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Descriptive statistics were used to describe the\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3087065230_0008"
+    ],
+    "reference_answer": "Descriptive statistics were used to describe the personal characteristics of the teachers in the sample, and the 1 Bu çalışma, 29-30 Kasım 2019 tarihinde yapılan 5",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3087065230.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Validity and Reliability of the Movement\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2996804995_0135"
+    ],
+    "reference_answer": "Validity and Reliability of the Movement Ability Measue: A Self-Report Instrument Proposed for Assessing Movement Across Diagnoses and Ability Levels",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2996804995.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Şekil 19’de GoogleNet naive\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2950076635_0094"
+    ],
+    "reference_answer": "Şekil 19’de GoogleNet naive ve inception modülü yer almaktadır",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2950076635.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Infectious diseases caused collective deaths even\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W3025991341_0011"
+    ],
+    "reference_answer": "Infectious diseases caused collective deaths even in developed and high-wealth countries such as the United States until the 21st century",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W3025991341.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Zhang, Coleman Haley, Kenneth\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2301.01269v1_0060"
+    ],
+    "reference_answer": "Zhang, Coleman Haley, Kenneth Steimel, Han Liu, and Lane Schwartz",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2301.01269v1.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"UPTI: Unlike the other two\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2306.15782v3_0049"
+    ],
+    "reference_answer": "UPTI: Unlike the other two, this is a synthetic data set introduced in 2013 by [51]",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2306.15782v3.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Only if the training\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1508.02496v3_0014"
+    ],
+    "reference_answer": "Only if the training and test data are similar",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1508.02496v3.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Öğretmen adaylarının mesleğe hazırlanmaları\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2971636577_0021"
+    ],
+    "reference_answer": "Öğretmen adaylarının mesleğe hazırlanmaları açısından, okulda öğrencilerine verecekleri dijital",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2971636577.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Advanced language model based detection Currently, Advanced\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1905.04749v2_0032"
+    ],
+    "reference_answer": "Advanced language model based detection Currently, Advanced pre-trained language models (i.e., BERT, ELECTRA, ELMo) are receiving great attention for several natural language tasks including text classification [1,22,36,38,42,44,61]",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1905.04749v2.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Figure 5: Each attention module\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1803.07724v1_0031"
+    ],
+    "reference_answer": "Figure 5: Each attention module is able to pick up on different features of an input image",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1803.07724v1.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Yağıştaki azalmalar, özellikle kış\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2330943289_0003"
+    ],
+    "reference_answer": "Yağıştaki azalmalar, özellikle kış ve sonbahar mevsimlerinde daha belirgindir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2330943289.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Figure 13 shows the\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1404.1664v1_0042"
+    ],
+    "reference_answer": "Figure 13 shows the interface for the final detailed description shown to the user",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1404.1664v1.pdf"
+  },
+  {
+    "question": "Parcaya gore \"için kapsayıcı bir afet\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4224324880_0049"
+    ],
+    "reference_answer": "için kapsayıcı bir afet yönetimi için oldukça önemlidir (Kadıoğlu, 2011; Okay, 2019)",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4224324880.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Mevcut sistem öğretmeni temel\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2052569469_0095"
+    ],
+    "reference_answer": "Mevcut sistem öğretmeni temel bilgi kaynağı olarak görmektedir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2052569469.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"To counteract such vulnerabilities, many\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2502.00306v2_0048"
+    ],
+    "reference_answer": "To counteract such vulnerabilities, many LLM deployments incorporate countermeasures like detection tools to selective reject such queries",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2502.00306v2.pdf"
+  },
+  {
+    "question": "What is A typical example?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2302.08893v4_0175"
+    ],
+    "reference_answer": "the prediction of diseases like influenza, whose distribution can dramatically change depending on the season, or in the presence of sudden outbreaks",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2302.08893v4.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"GovReport is a summarization\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2510.20303v2_0089"
+    ],
+    "reference_answer": "GovReport is a summarization dataset on reports from US government agencies proposed by Huang",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2510.20303v2.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Münevver Çetin – Abdussamet\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3179480970_0191"
+    ],
+    "reference_answer": "Münevver Çetin – Abdussamet Aktaş 4256 ♦ OPUS © Uluslararası Toplum Araştırmaları Dergisi desteklenmektedir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3179480970.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Örneğin 2000 yılından sonra ortaya çıkan salgın\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3034937075_0064"
+    ],
+    "reference_answer": "Örneğin 2000 yılından sonra ortaya çıkan salgın hastalıklar, turizm sektörü üzerindeki etkileri sadece bölgesel bazda gerçekleşirken, korona virüsü küresel bir boyutta turizm sektörünü durma noktasına getirmiştir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3034937075.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Amin Abolghasemi, Leif Azzopardi\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2510.20303v2_0116"
+    ],
+    "reference_answer": "Amin Abolghasemi, Leif Azzopardi, Seyyed Hadi Hashemi, Maarten de Rijke, and Suzan Verberne",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2510.20303v2.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Available: https://www.softkraft.co/enterprise-ai-trends/ [226] “Best\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2601.05264v1_0407"
+    ],
+    "reference_answer": "Available: https://www.softkraft.co/enterprise-ai-trends/ [226] “Best Enterprise RAG Platforms 2025,” Firecrawl, 2025",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2601.05264v1.pdf"
+  },
+  {
+    "question": "Parcaya gore \"An Integrative Model on the Factors Affecting\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3117102935_0132"
+    ],
+    "reference_answer": "An Integrative Model on the Factors Affecting Consumer’s Satisfaction, Trust and Repurchase Intention in Online Shopping (385554) [Doktora tezi, Bahçeşehir Üniversitesi]",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3117102935.pdf"
+  },
+  {
+    "question": "Parcaya gore \"PCA köşegen boyunca 1.00'leri\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4381596826_0053"
+    ],
+    "reference_answer": "PCA köşegen boyunca 1.00'leri yerleştirirken, PAF köşegen boyunca ortaklık tahminlerini yerleştirir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4381596826.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Köy eğitmen kursları ve köy öğretmen\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2043401310_0037"
+    ],
+    "reference_answer": "Köy eğitmen kursları ve köy öğretmen okullarının başarılı olması, artık eğitimde nasıl bir yol izlenmesi gerektiğini açıkça ortaya çıkarmıştı",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2043401310.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Working with generations X and\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2954670000_0161"
+    ],
+    "reference_answer": "Working with generations X and Y in generation Z period: Management of different generations ın business life",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2954670000.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"For example, paragraph-sized spans would reduce\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2509.20461v1_0095"
+    ],
+    "reference_answer": "For example, paragraph-sized spans would reduce the number of spans that need to be scored for long documents",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2509.20461v1.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Şüphesiz bu kayıpların ardında spekülatif dalgalanmalar da\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2906792338_0098"
+    ],
+    "reference_answer": "Şüphesiz bu kayıpların ardında spekülatif dalgalanmalar da vardır fakat yatırım araçlarının genel karakteristiği o yatırım aracının ilişkili olduğu alternatifleri ile korelasyonudur",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2906792338.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"The early stopping problem\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2201.12150v2_0167"
+    ],
+    "reference_answer": "The early stopping problem can be addressed retrospectively and projectively",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2201.12150v2.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Zoom, Adobe Connect, Cisco Webex Meetings veya\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3108779517_0019"
+    ],
+    "reference_answer": "Zoom, Adobe Connect, Cisco Webex Meetings veya GoToMeeting gibi web tabanlı video konferans sistemleri sayesinde sanal sınıflar öğrenenlere eş zamanlı (senkron) öğrenme ortamı sunmaktadır",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3108779517.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Geomatik Dergisi – 2020\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2975277427_0057"
+    ],
+    "reference_answer": "Geomatik Dergisi – 2020; 5(1); 19-26 25 Journal of Geomatics Şekil 15",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2975277427.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Eğitimciler İçin Dijital Yeterlilik\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3163782789_0107"
+    ],
+    "reference_answer": "Eğitimciler İçin Dijital Yeterlilik Ölçeği: Uyarlama, Geçerlik ve Güvenirlik Çalışması",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3163782789.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Özellikle yeme bozukluğu psikopatolojisinin en önemli bileşeni\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W3020770246_0103"
+    ],
+    "reference_answer": "Özellikle yeme bozukluğu psikopatolojisinin en önemli bileşeni olan yemek ve bedene dair zihni meşguliyet artışı (Fairburn, 2008) bu faktör ile oldukça ilişkilidir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W3020770246.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Description: According to [15], in ranking with\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1303.7310v1_0020"
+    ],
+    "reference_answer": "Description: According to [15], in ranking with prior, root is considered as data analyst’s prior knowledge or bias in terms of which nodes are considered important in a graph",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1303.7310v1.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Bununla birlikte, öğrencilerin travma sonrası\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4377990225_0077"
+    ],
+    "reference_answer": "Bununla birlikte, öğrencilerin travma sonrası stres bozukluğu düzeylerinin depremde bir yakınını kaybetme, Aynur KARABACAK ÇELİK",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4377990225.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"When decomposing it, a token update requires\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2402.01393v3_0044"
+    ],
+    "reference_answer": "When decomposing it, a token update requires both (1) adding information from new event(s) and (2) forgetting information from the oldest events",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2402.01393v3.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Altaş ve Selay (2005), 2001 yılında\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4225067933_0035"
+    ],
+    "reference_answer": "Altaş ve Selay (2005), 2001 yılında Türkiye’de borsada işlem gören şirketlerin mali oranları hesaplanarak lojistik regresyon analizi gerçekleştirmişlerdir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4225067933.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Finansal aktörler kendilerini güvende\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3037555926_0092"
+    ],
+    "reference_answer": "Finansal aktörler kendilerini güvende hissettikleri emtialardan olan altına yönelmektedirler",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3037555926.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"As already mentioned in section 1, a\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "cmp-lg_9803002v1_0189"
+    ],
+    "reference_answer": "As already mentioned in section 1, a prototype database system (called timedb) that supports a version of tsql2 has already appeared",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\cmp-lg_9803002v1.pdf"
+  },
+  {
+    "question": "Parcaya gore \"yüzyıl becerileri eleştirel düşünme ve metabilişsel becerilerin\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3199685764_0142"
+    ],
+    "reference_answer": "yüzyıl becerileri eleştirel düşünme ve metabilişsel becerilerin yanı sıra gerçek hayat senaryoları ve otantik öğrenme becerilerini entegre etme ve değerlendirme yeteneğini gerektirir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3199685764.pdf"
+  },
+  {
+    "question": "What are The frames closest to the cluster centers?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1501.07738v1_0007"
+    ],
+    "reference_answer": "chosen to be part of the summary",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1501.07738v1.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Dijitalleşmenin sunduğu imkânlar dâhilinde\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3094028526_0078"
+    ],
+    "reference_answer": "Dijitalleşmenin sunduğu imkânlar dâhilinde çalışanlar mekan ve zaman dinlemeden çalışacakları zamanı seçebilmektedirler",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3094028526.pdf"
+  },
+  {
+    "question": "Parcaya gore \"içeren bir ortamda hayatta\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2896179705_0037"
+    ],
+    "reference_answer": "içeren bir ortamda hayatta kalma ve gelişme kabiliyeti (Maskell, 2001: 5) olarak değerlendiren çalışmalardır",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2896179705.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Creative thinking in the early years\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3017026550_0220"
+    ],
+    "reference_answer": "Creative thinking in the early years of education, Early Years: An International Journal of Research and Development, 23(2), 143-154",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3017026550.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Sistem sorunsuz çalışmakta 3,3\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3111039222_0071"
+    ],
+    "reference_answer": "Sistem sorunsuz çalışmakta 3,3 Bence yeterince simulasyon, eğitim videoları ve açıklamalar mevcut",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3111039222.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Cari Oran: Firmanın sahip\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2786721436_0047"
+    ],
+    "reference_answer": "Cari Oran: Firmanın sahip olduğu dönen varlıklarıyla kısa vadeli borçlarını ödeyebilme gücünü gösterir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2786721436.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"YB vakalarında başta depresyon ve anksiyete olmak\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W3020770246_0029"
+    ],
+    "reference_answer": "YB vakalarında başta depresyon ve anksiyete olmak üzere psikolojik rahatsızlık şiddetinin de yüksek olması tedavi sürecini zorlaştırmakta ve bu sebeple önleyici çalışmalar giderek önem kazanmaktadır (Keski-Rahkonen ve Mustelin, 2016)",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W3020770246.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"For the first experiment\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2403.13468v1_0083"
+    ],
+    "reference_answer": "For the first experiment, we chose three diverse datasets",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2403.13468v1.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"BERTScore utilizes contextual embeddings from\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2601.05264v1_0146"
+    ],
+    "reference_answer": "BERTScore utilizes contextual embeddings from transformer models to calculate semantic similarity through cosine similarity of token representations",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2601.05264v1.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Users can choose among 44 physics topics\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2011.14743v1_0078"
+    ],
+    "reference_answer": "Users can choose among 44 physics topics (from particles and their interactions through dark matter, extra-dimensions to detectors and accelerators), 41 item types (e.g",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2011.14743v1.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"In Proceedings of the 56th Annual\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1912.02145v1_0072"
+    ],
+    "reference_answer": "In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 1683–1693",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1912.02145v1.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Afet ve Acil Durumlar İçin Belirlenmiş Toplanma\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2999896777_0088"
+    ],
+    "reference_answer": "Afet ve Acil Durumlar İçin Belirlenmiş Toplanma Alanlarının Yeterliklerinin Değerlendirilmesi: İzmit Örneği 977 alanlarının düzenlenme sürecinde yaşanan sorunlar, yeşil alanların işlevlerini yerine getiremediğini açıkça göstermiştir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2999896777.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Test tekrar test için yapılan uygulama\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2953012437_0076"
+    ],
+    "reference_answer": "Test tekrar test için yapılan uygulama sonunda elde edilen güvenirlik katsayısı sırasıyla ,81; ,79; ,68 ve 80 olarak hesaplanmıştır",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2953012437.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Tablo 4’te ilk 10 s›rada olup, Tonta’n›n\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W1594732853_0092"
+    ],
+    "reference_answer": "Tablo 4’te ilk 10 s›rada olup, Tonta’n›n çal›flmas›nda en s›k at›f yap›lan dergiler aras›nda yer almayan kaynaklar Bulletin of the Medical Library Association ve International Library Review’dir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W1594732853.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Cao, Z., Qin, T.\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2102.11903v2_0280"
+    ],
+    "reference_answer": "Cao, Z., Qin, T., Liu, T., Tsai, M., & Li, H",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2102.11903v2.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"|ux|: AVERAGE DISCRETE UNIT\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2408.13040v1_0087"
+    ],
+    "reference_answer": "|ux|: AVERAGE DISCRETE UNIT LENGTH OF THE UTTERANCE",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2408.13040v1.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Daha kapsamlı bir ifadeyle Blok zinciri\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3020908753_0014"
+    ],
+    "reference_answer": "Daha kapsamlı bir ifadeyle Blok zinciri, dağıtık, paylaşılan, şifrelenmiş, geri dönüşü olmayan ve bozulmayan bir bilgi deposudur [4]",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3020908753.pdf"
+  },
+  {
+    "question": "What is Its weak impact on other journals?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "0911.3091v1_0081"
+    ],
+    "reference_answer": "limited to university journals whose impact factors are low",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\0911.3091v1.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Bütünsel puanlama anahtarında ise\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2599521805_0025"
+    ],
+    "reference_answer": "Bütünsel puanlama anahtarında ise analitik puanlama anahtarından farklı olarak öğrencinin gösterdiği",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2599521805.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Çok yönlü ortamlar oluşturularak\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3199685764_0121"
+    ],
+    "reference_answer": "Çok yönlü ortamlar oluşturularak bireylerin sorgulama, eleştirel ve analitik düşünme becerilerinin geliştirilmesi hedeflenir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3199685764.pdf"
+  },
+  {
+    "question": "Parcaya gore \"The data of the study were obtained\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3033466871_0128"
+    ],
+    "reference_answer": "The data of the study were obtained by using Lifelong Learning Tendency Scale (Diker-Coşkun, 2009) and 21st Century Teacher Skills Use Scale (Orhan- Göksün, 2016)",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3033466871.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Kategoriler şu şekildedir; 1)\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4313350281_0101"
+    ],
+    "reference_answer": "Kategoriler şu şekildedir; 1) Örnekleme dahil edilen doktora tezlerinde nitel mi?",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4313350281.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"As the results in Table 4\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2510.19546v1_0062"
+    ],
+    "reference_answer": "As the results in Table 4 suggest, for unseen language pairs affected by forgetting, in-language instructions substantially outperform English instructions",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2510.19546v1.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Later on, Lughofer and Pratama (2018)\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2302.08893v4_0246"
+    ],
+    "reference_answer": "Later on, Lughofer and Pratama (2018) also proposed the first online active learning approach for evolving regression models",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2302.08893v4.pdf"
+  },
+  {
+    "question": "Parcaya gore \"‘Distance Education: Advantages and Disadvantages of\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3027334841_0142"
+    ],
+    "reference_answer": "‘Distance Education: Advantages and Disadvantages of the Point of View of Education and Society’ DOI: 10.5585/Dialogia.n29.7661 Özkök A",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3027334841.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Using booking value as an indicator of\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2210.07774v3_0025"
+    ],
+    "reference_answer": "Using booking value as an indicator of quality, we can apply the broad classification that the majority ∼80% of users are affordabilityleaning",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2210.07774v3.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"With carefully designed objectives and billions of\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1910.11411v1_0007"
+    ],
+    "reference_answer": "With carefully designed objectives and billions of words used for pretraining, they have achieved astonishing results in several tasks including predicting entailment relationship, semantic textual similarity, and question answering",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1910.11411v1.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"To the best of\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2509.08759v3_0021"
+    ],
+    "reference_answer": "To the best of the author’s knowledge, this flexibility to represent 2",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2509.08759v3.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Teams are equipped with the requisite knowledge\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2601.05264v1_0198"
+    ],
+    "reference_answer": "Teams are equipped with the requisite knowledge of engineering patterns and anti-patterns to construct scalable, resilient RAG systems that operate consistently in production environments",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2601.05264v1.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Our graph construction takes these assumptions into\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2601.15518v2_0058"
+    ],
+    "reference_answer": "Our graph construction takes these assumptions into account, where the first and second degree directed connections form the basis of a network-theoretic rank",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2601.15518v2.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"As a result, EBIT declined by\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2509.20461v1_0077"
+    ],
+    "reference_answer": "As a result, EBIT declined by about $100 million just related to this additional inventory actions we took",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2509.20461v1.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Ni-Ti alloys had some properties\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W2976350270_0121"
+    ],
+    "reference_answer": "Ni-Ti alloys had some properties that did not possessed in the previous traditional materials, i.e",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W2976350270.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"According to the results, the electricity generation\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W3176125254_0012"
+    ],
+    "reference_answer": "According to the results, the electricity generation company with the highest financial performance is Enka, and the lowest performance belongs to the Gama Energy company",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W3176125254.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Şekil 1’de bir yol\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W1602659290_0032"
+    ],
+    "reference_answer": "Şekil 1’de bir yol analizi modeli örneği gösterilmiştir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W1602659290.pdf"
+  },
+  {
+    "question": "What is As mentioned previously, the former?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2306.06371v1_0129"
+    ],
+    "reference_answer": "initialized from GPT-1 checkpoints, and the latter is trained from scratch",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2306.06371v1.pdf"
+  },
+  {
+    "question": "Parcaya gore \"It is known that, reading habit as\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W1844253084_0005"
+    ],
+    "reference_answer": "It is known that, reading habit as a cultural attitude in Turkey is on the average lower than those being exercised in developed countries",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W1844253084.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"In Proceedings of the 2019 AAAI/ACM Conference\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2507.03479v1_0067"
+    ],
+    "reference_answer": "In Proceedings of the 2019 AAAI/ACM Conference on AI, Ethics, and Society, AIES 2019, Honolulu, HI, USA, January 27-28, 2019, Vincent Conitzer, Gillian K",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2507.03479v1.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Bir diğer araştırmada ise fen derslerinde öğrencilerin\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3037639888_0022"
+    ],
+    "reference_answer": "Bir diğer araştırmada ise fen derslerinde öğrencilerin öğrenme motivasyonlarının okuldaki notları arttıkça azaldığını da belirtmektedir (Carreira, 2011; Tuan, Chin & Shieh, 2005)",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3037639888.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Sonuç olarak ortaokul öğrencilerinin saldırganlık\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2945033038_0096"
+    ],
+    "reference_answer": "Sonuç olarak ortaokul öğrencilerinin saldırganlık ve dijital oyun bağımlılık düzeyleri arasında yüksek düzeyde ilişki saptanmıştır",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2945033038.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Yapılan çalışmalar sonucunda Kızıl Kilise’nin\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2975277427_0005"
+    ],
+    "reference_answer": "Yapılan çalışmalar sonucunda Kızıl Kilise’nin dış cephesinin ölçekli çizimleri, üç boyutlu modeli ve nokta bulutları elde edildi",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2975277427.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Geleceğe yönelik tahminleri sağlam temellere oturtabilecek nitel\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2793262725_0185"
+    ],
+    "reference_answer": "Geleceğe yönelik tahminleri sağlam temellere oturtabilecek nitel veriler ancak ölçüm veya laboratuvar deneyleri vasıtasıyla elde edilebilir ki, mevcut teknolojik imkânlarla dünya ölçeğinde böyle bir deney de olası değildir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2793262725.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Kümeleme algoritmaları, veri madenciliği tekniklerinde de olduğu\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2778747640_0081"
+    ],
+    "reference_answer": "Kümeleme algoritmaları, veri madenciliği tekniklerinde de olduğu gibi, büyük veri analizinde benzer nitelikteki grupların ve alt grupların belirlenmesinde veya farklılıklarının ortaya çıkarılmasında kullanılmaktadır",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2778747640.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Posttraumatic stress disorder in parents\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3113287978_0157"
+    ],
+    "reference_answer": "Posttraumatic stress disorder in parents and youth after health-related disasters.Disaster Medicine and Public Health Preparedness, 7(1), 105-110",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3113287978.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"He identified neuroscientific grounding for\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1705.05172v1_0164"
+    ],
+    "reference_answer": "He identified neuroscientific grounding for the connection between several neurotransmitters and several reinforcement learning parameters",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1705.05172v1.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Deep Convolutional Neural Networks Deep convolutional neural\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1501.07738v1_0012"
+    ],
+    "reference_answer": "Deep Convolutional Neural Networks Deep convolutional neural networks (DCNNs) have recently been used to obtain astonishing performances in both image classification [16, 17] and image retrieval [18] tasks",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1501.07738v1.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Küresel sınır ötesi e-ticaret\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3117102935_0002"
+    ],
+    "reference_answer": "Küresel sınır ötesi e-ticaret de ülkeler arasında yaygınlaşmaktadır",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3117102935.pdf"
+  },
+  {
+    "question": "Parcaya gore \" Yaşamak için çalışma,  İş/yaşam dengesi\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2788634786_0050"
+    ],
+    "reference_answer": " Yaşamak için çalışma,  İş/yaşam dengesi,  Takım çalışması,  Uzun çalışma yerine akıllıca çalışma,  Yapı ve yönlendirilme isteği,  Şüphecilik,  Kuralları sevmemek,  İş motivasyonları yüksek",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2788634786.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Azure AI Search demonstrates\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2601.05264v1_0096"
+    ],
+    "reference_answer": "Azure AI Search demonstrates notable improvements with manageable latency for reranking operations [56]",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2601.05264v1.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Despite it is a narrow time period\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2793262725_0004"
+    ],
+    "reference_answer": "Despite it is a narrow time period in historical span, use of fossil energy sources boosts carbon emission and causes global warming",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2793262725.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Çalışma sonuçlarına bakıldığında Türkiye’de çeşitli\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4312048110_0081"
+    ],
+    "reference_answer": "Çalışma sonuçlarına bakıldığında Türkiye’de çeşitli fakültelerde okumakta olan öğrencilerin orta düzeyde yapay zekâ kaygısına sahip oldukları görülmektedir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W4312048110.pdf"
+  },
+  {
+    "question": "Parcaya gore \"“Y Kuşağı Öğrencilerinin Muhasebe Eğitimine Bakışı: Atatürk\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2788634786_0174"
+    ],
+    "reference_answer": "“Y Kuşağı Öğrencilerinin Muhasebe Eğitimine Bakışı: Atatürk Üniversitesi İİBF’de Bir Araştırma”, Süleyman Demirel University The Journal of Faculty of Economics and Administrative Science, 20(1): 261-276",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2788634786.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Öğrencilerin sınıfı zaten geçeceklerine dair algılarının olduğunu\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3039763527_0079"
+    ],
+    "reference_answer": "Öğrencilerin sınıfı zaten geçeceklerine dair algılarının olduğunu belirten K16, “Belki de ironik olarak öğrenciler normal zamanlara göre daha ümitli ve mutlu bile olabilirler",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3039763527.pdf"
+  },
+  {
+    "question": "Parcaya gore \"Post-traumatic symptoms, which have a negative\" ile ilgili ne soyleniyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4377990225_0005"
+    ],
+    "reference_answer": "Post-traumatic symptoms, which have a negative impact on a person’s psychological stability, can be considered one of these negatives",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4377990225.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"For named entities, model trained on out-ofdomain\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1707.07062v1_0040"
+    ],
+    "reference_answer": "For named entities, model trained on out-ofdomain data pays more attention to PERSON and less attention to ORGANIZATION, while the indomain trained model does reverse",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1707.07062v1.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"And an effective meeting\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1606.07965v1_0003"
+    ],
+    "reference_answer": "And an effective meeting always leads to concrete decisions",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1606.07965v1.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Bulgular ve Yorum Çalışmanın bu bölümünde Covid-19\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W3095363820_0088"
+    ],
+    "reference_answer": "Bulgular ve Yorum Çalışmanın bu bölümünde Covid-19 izolasyon döneminde uygulanan uzaktan eğitim faaliyeti hakkında ilkokul öğrencileri ve ebeveynleri ile sınıf öğretmenlerinden elde edillen görüşlere yer verilecektir",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W3095363820.pdf"
+  },
+  {
+    "question": "According to the passage, what is stated about \"Olgubilim deseni, farkında olduğumuz\"?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W2950344967_0234"
+    ],
+    "reference_answer": "Olgubilim deseni, farkında olduğumuz ancak derinlemesine ve ayrıntılı bir anlayışa sahip olmadığımız olgulara odaklanmaktadır",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W2950344967.pdf"
+  },
+  {
+    "question": "What are Springer Nature 2021 LATEX template Learning Curves for Decision Making 41?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2201.12150v2_0288"
+    ],
+    "reference_answer": "replicated until the class balance is established again",
+    "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2201.12150v2.pdf"
+  }
+]

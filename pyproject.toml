@@ -1,0 +1,23 @@
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
+pythonVersion = "3.14"
+pythonPlatform = "Windows"
+typeCheckingMode = "basic"
+exclude = ["academiq_single.py"]
+reportMissingImports = false
+reportMissingModuleSource = false
+reportGeneralTypeIssues = false
+
+[tool.mypy]
+python_version = "3.14"
+ignore_errors = true
+exclude = ["academiq_single\\.py$"]
+
+[[tool.mypy.overrides]]
+module = [
+    "dotenv.*", "sentence_transformers.*", "torch.*", "requests.*",
+    "groq.*", "pandas.*", "fitz.*",
+    "langdetect.*", "bs4.*", "faiss.*", "rouge_score.*", "transformers.*"
+]
+ignore_missing_imports = true

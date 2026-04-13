@@ -1,0 +1,5 @@
+# Wrapper kept at repo root for convenience.
+# Install with:
+#   pip install -r requirements.txt
+-r config/requirements.txt
+

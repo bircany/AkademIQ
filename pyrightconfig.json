@@ -1,0 +1,18 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonVersion": "3.14",
+  "pythonPlatform": "Windows",
+  "typeCheckingMode": "basic",
+  "exclude": [
+    "academiq_single.py"
+  ],
+  "reportMissingImports": false,
+  "reportMissingModuleSource": false,
+  "reportGeneralTypeIssues": false,
+  "reportOptionalMemberAccess": false,
+  "reportIndexIssue": false,
+  "reportOperatorIssue": false,
+  "reportAttributeAccessIssue": false,
+  "reportArgumentType": false
+}

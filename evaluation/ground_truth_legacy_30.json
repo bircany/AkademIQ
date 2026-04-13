@@ -1,0 +1,242 @@
+[
+  {
+    "question": "How is length awareness enforced in the dialogue summarization instruction?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2310.10981v3_0040"
+    ],
+    "reference_answer": "They append an instruction saying the summary should be around {summary length} words and augment each sample once."
+  },
+  {
+    "question": "What kind of information do the 'data splits' questions recommend reporting?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2006.16189v4_0039"
+    ],
+    "reference_answer": "Statistics on data size and type distribution plus plots or tables showing class counts or binned value histograms and data type breakdowns."
+  },
+  {
+    "question": "What is the purpose of early discarding in model selection?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2201.12150v2_0149"
+    ],
+    "reference_answer": "To stop evaluating a candidate once it is clearly not competitive with the current best, comparing to another learner instead of its own learning curve."
+  },
+  {
+    "question": "How are the sub-network parameters interpreted in the Fourier network?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2509.08759v3_0103"
+    ],
+    "reference_answer": "Hidden-to-output weights are interpreted as amplitudes and the biases as phase shifts."
+  },
+  {
+    "question": "What datasets are used for evaluation in the experiments?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2312.00513v1_0029"
+    ],
+    "reference_answer": "Two versions of the large-scale IMDb movie reviews dataset."
+  },
+  {
+    "question": "In the GPT-3.5-TURBO-0125 RAG procedure, what are the first steps?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2411.18583v1_0034"
+    ],
+    "reference_answer": "Create a custom OpenAI Assistant, collect the SciTLDR dataset, select GPT-3.5-TURBO-0125, enable retrieval, and add the dataset for LLM knowledge."
+  },
+  {
+    "question": "When is using the same holdout test set at each step reasonable?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2302.08893v4_0308"
+    ],
+    "reference_answer": "When the data stream is stationary and does not evolve over time."
+  },
+  {
+    "question": "Which seven Wikipedia categories were used to collect music content?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2507.23334v2_0033"
+    ],
+    "reference_answer": "Artists, genres, instruments, history, technology, theory, and forms."
+  },
+  {
+    "question": "Which document priors are used and what conclusion is drawn about them?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1404.7099v1_0017"
+    ],
+    "reference_answer": "Citation count, PageRank, and co-citation cluster are used, but their effect is limited; more query-dependent priors and combining citation with content may help."
+  },
+  {
+    "question": "What trade-offs must RAG architectural decisions negotiate?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2601.05264v1_0065"
+    ],
+    "reference_answer": "They must balance computational efficiency, accuracy requirements, and system complexity relative to application needs."
+  },
+  {
+    "question": "How is the decision summary formed in the dialogue summarization method?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1606.07965v1_0014"
+    ],
+    "reference_answer": "Selected decision-related dialogue acts are concatenated to form the decision summary, with optional token-level summarization."
+  },
+  {
+    "question": "What two document types are studied for domain adaptation in summarization?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1707.07062v1_0008"
+    ],
+    "reference_answer": "News stories and opinion articles from the New York Times Annotated Corpus."
+  },
+  {
+    "question": "What capabilities does the adversary have in the black-box RAG threat model?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2502.00306v2_0045"
+    ],
+    "reference_answer": "The adversary can query the system and use an auxiliary LLM but lacks knowledge of the retriever/generator models and their hyperparameters."
+  },
+  {
+    "question": "Why is there no single threshold for the term overlap scoring function?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "cs_0107006v1_0037"
+    ],
+    "reference_answer": "Because relative score (rank) matters more than an absolute threshold, and algorithms make explicit use of relative rank."
+  },
+  {
+    "question": "What challenge motivates automated literature review approaches?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2411.18583v1_0002"
+    ],
+    "reference_answer": "The ever-increasing number of research articles makes manual literature review difficult."
+  },
+  {
+    "question": "Metin, duygunun RL ajanlarında etkileşimli öğrenmeye nasıl fayda sağlayabileceğine dair hangi bulguları özetliyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "1705.05172v1_0189"
+    ],
+    "reference_answer": "Çalışmalar daha etkili iletişim, ajanın daha ikna edici bulunması, bağlantı hissi ve robot zekâsı algısında artış; ayrıca etkileşim sonrası daha hoş his raporları olduğunu söylüyor. Bu da duygunun etkileşimli öğrenmeye fayda sağlayabileceğini gösteriyor."
+  },
+  {
+    "question": "Bu parça, mevcut veri kümesinin derin/ileri modeller için neden sorunlu olduğunu nasıl açıklıyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "1905.04749v2_0010"
+    ],
+    "reference_answer": "Veri kümesi kısa/az olduğu için ileri NN tabanlı modellerde overfitting görüldüğü ve bazı çalışmaların derin modelleri hiç denemediği belirtiliyor."
+  },
+  {
+    "question": "Küçük veriyle fine-tune edilen önceden eğitilmiş modeller için verilen örnek nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "1905.04749v2_0017"
+    ],
+    "reference_answer": "RoBERTa, yalnızca 500 eğitim örneğiyle fine-tune edildiğinde %90+ doğruluk elde ederken, geleneksel ve derin modeller %80’e ulaşamıyor."
+  },
+  {
+    "question": "Llama modeliyle ilgili hangi 'tuhaf' davranış gözlemlenmiş?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "2502.00306v2_0213"
+    ],
+    "reference_answer": "İlişkisiz dokümanlar varken soru yanıtlama performansı belirgin biçimde düşüyor; hedef doküman sağlanınca artması bekleniyor."
+  },
+  {
+    "question": "Veri alanları model tahmini olmasa bile neden periyodik yeniden değerlendirme ve yeniden eğitim öneriliyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "2306.04338v1_0048"
+    ],
+    "reference_answer": "Sosyolojik ve ekonomik süreçler doğal olarak concept drift’e eğilimli olduğu için modellerin periyodik olarak yeniden değerlendirilip eğitilmesi gerekir."
+  },
+  {
+    "question": "IR görevlerinde sorguların kısa olması sistem tasarımında neyi zorunlu kılar?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "2403.13468v1_0007"
+    ],
+    "reference_answer": "Sorgular yeterli semantik bilgi taşımayabileceğinden, sistemin alanı (domain) örtük biçimde çıkarabilmesi gerekebilir."
+  },
+  {
+    "question": "Appraisal theory’nin yenilik kavramını hangi alt öğelere böldüğü belirtiliyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "1705.05172v1_0098"
+    ],
+    "reference_answer": "Aşinalık, anilik ve öngörülebilirlik."
+  },
+  {
+    "question": "Periyodik olmayan fonksiyonlar için Fourier serisinin periyodik uzantısı hangi sorunu doğurur?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "2509.08759v3_0006"
+    ],
+    "reference_answer": "Sınırda süreksizlikler oluşturur ve salınımlı davranışa yol açar (Gibbs fenomeni)."
+  },
+  {
+    "question": "Alıntı grafiğinde hangi gözlem yapılmış ve bunun sonucu ne olmuş?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "1707.01425v1_0029"
+    ],
+    "reference_answer": "Öz‑atıf olmadığı ve grafikte self‑loop bulunmadığı görülmüş; bu özellik sınıflandırmada kullanılmamış."
+  },
+  {
+    "question": "Deneylerde kullanılan değerlendirme metrikleri nelerdir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "2403.13468v1_0058"
+    ],
+    "reference_answer": "MAP@100, MRR@100, R@100, NDCG@10, NDCG@3 ve P@1."
+  },
+  {
+    "question": "İki anotörün anlaşma oranları hangi boyutlarda verilmiş?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "2309.15217v2_0038"
+    ],
+    "reference_answer": "Faithfulness ve context relevance için yaklaşık %95, answer relevance için yaklaşık %90."
+  },
+  {
+    "question": "RAG sistemleri için araştırma soruları hangi başlıkları kapsıyor?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "2601.05264v1_0028"
+    ],
+    "reference_answer": "Mimari örüntüler, ölçeklenebilirlik‑doğruluk‑dağıtım gereksinimleri, karmaşıklık‑performans ödünleri, güven kalibrasyonu ve güvenlik mekanizmaları, kanonikten ajanlı RAG’e evrim trendleri."
+  },
+  {
+    "question": "Özetlenen diyaloğa göre Ken hafta sonunda neler yapacak?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "2310.10981v3_0167"
+    ],
+    "reference_answer": "Cumartesi gece bir gösteriye gidecek, Pazar da torunlarını hayvanat bahçesinde görecek."
+  },
+  {
+    "question": "Aynı test setini her adımda kullanmak ne zaman makuldür?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "2302.08893v4_0308"
+    ],
+    "reference_answer": "Veri akışı durağansa ve zamanla evrilmiyorsa makuldür."
+  },
+  {
+    "question": "Müzik içeriği toplamak için Wikipedia’da hangi yedi kategori kullanılmıştır?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "2507.23334v2_0033"
+    ],
+    "reference_answer": "Sanatçılar, türler, enstrümanlar, tarih, teknoloji, teori ve formlar."
+  }
+]

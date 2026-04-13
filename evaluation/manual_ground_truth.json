@@ -1,0 +1,3002 @@
+﻿[
+  {
+    "question": "“Restoranlarda Bahşiş İle İlgili Yayınlanan Makalelerin Bibliyometrik Analizi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2749713212_0008"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2749713212.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“BİST turizm endeksi ile dolar kuru, dolar endeksi ve petrol fiyatları arasındaki nedensellik ilişkisinin ampirik analizi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2964350864_0002"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2964350864.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“PROBLEM ÇÖZME BAĞLAMINDA MATEMATİKSEL İLİŞKİLENDİRME BECERİSİ: ÖĞRETMEN ADAYLARI ÖRNEĞİ” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2965508841_0031"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2965508841.pdf",
+        "page": 3
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Programlama Öğretiminde Robot Kullanımı - Mbot Örneği” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4205449431_0077"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4205449431.pdf",
+        "page": 10
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“AĞ TOPLUMUNDA SOSYALLEŞME VE YABANCILAŞMA” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4313350330_0099"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4313350330.pdf",
+        "page": 14
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“İlkokul Matematik Öğretim Programı Dersi Kazanımlarının Yenilenen Bloom Taksonomisine Göre İncelenmesi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2965174925_0059"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2965174925.pdf",
+        "page": 9
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“KREDİ TEMERRÜT TAKASI, DÖVİZ KURU VE BİST100 ENDEKSİ İLİŞKİSİ” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2964350864_0002"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2964350864.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Aslanpençesi (Alchemilla ellenbergiana) Ekstrelerinin Antioksidan ve Antimikrobiyal Özelliklerinin Belirlenmesi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2770413339_0053"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2770413339.pdf",
+        "page": 7
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Çevrimiçi Öğrenme Ortamlarında Öğrenci Bağlılık Ölçeği’nin Türkçe Uyarlaması: Geçerlik ve Güvenirlik Çalışması” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3087065230_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3087065230.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Yüksek riskli gebelerde psikolojik sağlamlık, algılanan stres ve psikososyal sağlık” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2982390287_0048"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2982390287.pdf",
+        "page": 5
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Anadolu'da Aydınlanma Hareketinin Doğuşu: Köy Enstitüleri” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2043401310_0067"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2043401310.pdf",
+        "page": 10
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“TURİST REHBERLİĞİ ALANININ BİBLİYOMETRİK PROFİLİ (ULUSAL TURİZM KONGRELERİ BİLDİRİLERİ)” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2975303033_0005"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2975303033.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Dinî Başa Çıkma ile Umut, Hayat Memnuniyeti ve Psikolojik Sağlamlık Arasındaki Etkileşim Üzerine Bir Araştırma” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3095180594_0011"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3095180594.pdf",
+        "page": 3
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Arşiv Belgelerine Göre Cumhuriyetin İlk Yıllarında Doğu Türkistan’ın Genel Durumu ve Türkiye ile Kültürel Münasebetler” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4214823869_0074"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4214823869.pdf",
+        "page": 14
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“WARWICK-EDINBURGH MENTAL İYİ OLUŞ ÖLÇEĞİ KISA FORMU’NUN TÜRKÇE’YE UYARLANMASI: GEÇERLİK VE GÜVENİRLİK ÇALIŞMASI” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2921360526_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2921360526.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“İKLİM DEĞİŞİKLİĞİ İLE MÜCADELEDE KARBON PİYASALARININ ROLÜ” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2980336930_0036"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2980336930.pdf",
+        "page": 4
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“SWARA VE WASPAS YÖNTEMLERİ İLE SUNUCU SEÇİMİ” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4313350330_0099"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4313350330.pdf",
+        "page": 14
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Kültürel Miras Eğitimine İlişkin Sosyal BilgilerÖğretmenlerinin Görüşleri” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3203716735_0022"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3203716735.pdf",
+        "page": 3
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“İLETİŞİMİN YENİ YÜZÜ: DİJİTAL PAZARLAMA VE SOSYAL MEDYA PAZARLAMASI” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2796773352_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2796773352.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Medyatik Bir Çalışma Alanı Olarak Eleştirel Söylem Çözümlemesi (Televizyon Dizileri Örneğinde)” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4313350330_0099"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4313350330.pdf",
+        "page": 14
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“VIX KORKU ENDEKSİNİN FİNANSAL GÖSTERGELER ÜZERİNDEKİ ETKİSİ: TÜRKİYE ÖRNEĞİ” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2964350864_0002"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2964350864.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Üniversite Öğrencilerinde Öz-yeterlilik ve Stresle Başa Çıkma Stratejilerinin Bilişsel Esnekliği Yordama Düzeyleri” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W1492421347_0033"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W1492421347.pdf",
+        "page": 4
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Ortaokul öğrencilerinde Dijital Oyun Bağımlılığı ve Saldırganlık” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2945033038_0098"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2945033038.pdf",
+        "page": 17
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“ÖĞRETMEN ADAYLARININ DOĞAL AFET OKURYAZARLIK DÜZEYLERİNİN ÇEŞİTLİ DEĞİŞKENLERE GÖRE İNCELENMESİ” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2965508841_0031"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2965508841.pdf",
+        "page": 3
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“FEN BİLİMLERİ DERSİ ‘MADDENİN DEĞİŞİMİ’ ÜNİTESİ İLE İLGİLİ BAŞARI TESTİ GELİŞTİRME: GEÇERLİK VE GÜVENİRLİK ÇALIŞMASI” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4313350308_0192"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4313350308.pdf",
+        "page": 22
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Aile İşlevselliğinin Evlilik Doyumuyla İncelenmesi - Investigation of Family Functionality with Marital Satisfaction” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4200119804_0094"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4200119804.pdf",
+        "page": 9
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Bir İyi Yönetişim İlkesi Olarak Katılımcılık ve Türk Kamu Yönetiminde Katılımcılığın Konumu” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2963516572_0009"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2963516572.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“BÖTE BÖLÜMÜ ÖĞRETMEN ADAYLARININ DİJİTAL OKURYAZARLIK DÜZEYLERİ VE SİBER ZORBALIĞA İLİŞKİN DUYARLILIKLARININ İNCELENMESİ” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2921795614_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2921795614.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Lise Öğrencilerinin Yalnızlık Düzeyleri ile Akıllı Telefon Bağımlılığı Arasındaki İlişki” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3013056557_0005"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3013056557.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Türkiye’de Özel Eğitim Alanında Yapılmış Lisansüstü Tezlerin Çeşitli Değişkenler Açısından İncelenmesi (2008-2013)” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W1559862773_0067"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W1559862773.pdf",
+        "page": 12
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Rusya Federasyonu Yargı Sistemi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2988167050_0012"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2988167050.pdf",
+        "page": 5
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Öğretmen Adaylarının Mutluluk, İyimserlik, Yaşam Anlamı ve Yaşam Doyumlarının İncelenmesi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2778324286_0098"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2778324286.pdf",
+        "page": 19
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Öğretmen Adaylarının Eğitim Programı Okuryazarlığı Düzeyleri” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2900558916_0113"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2900558916.pdf",
+        "page": 14
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Aile İçinde Öfke ve Saldırganlığın Yansımaları” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3198205601_0084"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3198205601.pdf",
+        "page": 12
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Aydın ilinde yetiştirilen ticari çilek çeşitlerinin fiziksel, kimyasal, biyoaktif ve aroma özellikleri” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2770413339_0053"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2770413339.pdf",
+        "page": 7
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Bibliyometrik Bir Analiz İle Yönetim Düşünce Sisteminin İncelenmesi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2896670707_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2896670707.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Modern Çağın Bütünsel Teknolojik Bağımlılığı: Phubbing” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3155378272_0030"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3155378272.pdf",
+        "page": 5
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“İşe Angaje Olma ve İş Tatmini Arasındaki İlişki: Hekim Ve Hemşireler Üzerine Nicel Bir Araştırma” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4313350375_0047"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4313350375.pdf",
+        "page": 6
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Öznel Kariyer Başarısı: Bir Ölçek Uyarlama Çalışması” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2766614481_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2766614481.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Van Depremi sonrasında travma sonrası stres bozukluğu belirtilerinin psikolojik dayanıklılık ile ilişkisi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4377990225_0018"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4377990225.pdf",
+        "page": 4
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“ALGILANAN SOSYAL DESTEK VE STRESLE BAŞA ÇIKMA TARZLARI ARASINDAKİ İLİŞKİDE ALGILANAN ÖZ YETERLİLİĞİN ROLÜ” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2969129391_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2969129391.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Yetişkin Yaşam Doyumu Ölçeğinin Geliştirilmesi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2955260867_0067"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2955260867.pdf",
+        "page": 9
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Ruh Sağlığı Okuryazarlığı Ölçeği’nin (Rsoy Ölçeği) Türkçe Geçerlilik ve Güvenilirliğinin Değerlendirilmesi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2931498870_0028"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2931498870.pdf",
+        "page": 4
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“TÜRKİYE’DE ENERJİ TÜKETİMİ VE EKONOMİK BÜYÜME: ARDL SINIR TESTİ YAKLAŞIMI” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2573706094_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2573706094.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“TÜRK TOPLUMUNDA SURİYELİLERE YÖNELİK ALGILANAN TEHDİTLER VE ÇÖZÜM ÖNERİLERİ” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2977991066_0118"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2977991066.pdf",
+        "page": 19
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Dijital Okuryazarlık Ölçeği: Türkçe ’ye Uyarlama Çalışması” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2738992395_0059"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2738992395.pdf",
+        "page": 11
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Türkiye’de Devlet-Sivil Toplum Kuruluşları İlişkisi ve Sivil Toplum Kuruluşlarına Katılım” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2973685643_0107"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2973685643.pdf",
+        "page": 13
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“TÜRKİYE’DE EKONOMİK BÜYÜME VE KARBON SALINIMI İLİŞKİSİ: ENGLE-GRANGER EŞBÜTÜNLEŞME ANALİZİ (1960 - 2013)” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2797197480_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2797197480.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Adaçayı (Salvia spp.) Türlerinde Çimlenme ve Çıkış Performansını Arttırıcı Uygulamalar” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2922171978_0021"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2922171978.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“İdris-i Bitlisî'nin Heşt Bihişt'inin İki Tip Nüshası Üzerine Bir İnceleme” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2465915946_0148"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2465915946.pdf",
+        "page": 32
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Üniversite öğrencilerinde madde kullanımı, şiddet ve bazı psikolojik özellikler” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2993082969_0050"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2993082969.pdf",
+        "page": 5
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Vardiyalı ve Gündüz Çalışan Sağlık Çalışanlarında Uyku Kalitesi, Reaksiyon Zamanı, Stres ve İyilik Halinin Karşılaştırılması” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2979511217_0001"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2979511217.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Küreselleşme, Bilgi Toplumu ve Eğitim” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2052569469_0051"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2052569469.pdf",
+        "page": 9
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“2018 Yılı Liseye Geçiş Sınavı (LGS) Matematik Sorularının Öğrenme Alanları ve Yenilenmiş Bloom Taksonomisi Bağlamında Değerlendirilmesi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2950918907_0022"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2950918907.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Y KUŞAĞI VE TEKNOLOJİ: Y KUŞAĞININ İLETİŞİM TEKNOLOJİLERİNİ KULLANIM ALIŞKANLIKLARI” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4313391669_0004"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4313391669.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“BEBEK PATLAMASI, X VE Y KUŞAĞI YÖNETİCİLERİN ÖRGÜTSEL BAĞLILIK DÜZEYLERİNİN KAMU VE ÖZEL SEKTÖR FARKLILIKLARINA GÖRE İNCELENMESİ: BİR ARAŞTIRMA” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2788634786_0001"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2788634786.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Banka Personel Seçiminin Çok Kriterli Karar Verme Yöntemlerinden Entropi Temelli ARAS Yöntemi İle Değerlendirilmesi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4296367471_0001"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4296367471.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“KARANLIK ÜÇLÜ’NÜN (NARSİSİZM, MAKYAVELİZM VE PSİKOPATİ) İŞ TATMİNİNE ETKİSİNİN İNCELENMESİ” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2748032353_0081"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2748032353.pdf",
+        "page": 12
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Yapay Zeka Olgusunun Güncel Sanat Çalışmalarındaki Açılımları” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2988791109_0114"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2988791109.pdf",
+        "page": 14
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“YABANCI DÜŞMANLIĞI (ZENOFOBİ) ÖLÇEĞİNİN TÜRK KÜLTÜRÜNE UYARLANMASI: GEÇERLİK VE GÜVENİRLİK ÇALIŞMASI” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2898593069_0103"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2898593069.pdf",
+        "page": 19
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Derin Öğrenme Modelleri ve Uygulama Alanlarına İlişkin Bir Derleme” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2950076635_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2950076635.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“OECD Ülkelerinin Lojistik Performanslarının SWARA Tabanlı EDAS Yöntemi ile Değerlendirilmesi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2955496501_0002"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2955496501.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Palmer Kuraklık İndisi’ne Göre İç Anadolu Bölgesi’nin Konya Bölümü’ndeki Kurak Dönemler ve Kuraklık Şiddeti” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2330943289_0089"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2330943289.pdf",
+        "page": 15
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Özel Sermayeli Bankaların Kurumsal Sürdürülebilirlik Performanslarının Değerlendirilmesine Yönelik Çok Kriterli Bir Yaklaşım: Entropi-ARAS Bütünleşik Modeli” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2981586289_0028"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2981586289.pdf",
+        "page": 4
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Teknoloji ve Kent Yaşamında Dönüşüm: Akıllı Kentler” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4403135227_0099"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4403135227.pdf",
+        "page": 14
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“AFET RİSK YÖNETİMİNDE TRANSDİSİPLİNER YAKLAŞIM” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4313350330_0099"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4313350330.pdf",
+        "page": 14
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Sağlıklı Beslenmeye İlişkin Tutum Ölçeği (SBİTÖ): Geçerlik ve Güvenirlik Çalışması” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2953012437_0008"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2953012437.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Ergenlik Döneminde Mutluluk ve Umut” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3148469594_0070"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3148469594.pdf",
+        "page": 8
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Ceza hukukunda suçun mağduru kavramının sınırları” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3003362782_0025"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3003362782.pdf",
+        "page": 4
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“YÖNETİCİ VE ÖĞRETMEN GÖRÜŞLERİNE GÖRE GÖÇMEN ÇOCUKLARIN EĞİTİM SORUNLARI VE ÇÖZÜM ÖNERİLERİ” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2790311207_0032"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2790311207.pdf",
+        "page": 3
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Aile içi iletişim” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2953365268_0082"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2953365268.pdf",
+        "page": 16
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Özel Gereksinimi Olan Çocukların Ailelerinde Umutsuzluk ve Depresyon” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2781150655_0003"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2781150655.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“İşe Tutulma Ölçeği Çok Kısa Versiyonu (UWES-3) Geçerlilik ve Güvenilirlik Çalışması: Alternatif Bir Versiyon (UWES-6) Önerisi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2979685350_0001"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2979685350.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“BMİDÇS'den Paris Anlaşması'na: Birleşmiş Milletler'in İklim Değişikliğiyle Mücadele Çabaları” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2980336930_0006"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2980336930.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Pozitif Doğum Deneyimi İçin İntrapartum Bakım Modeli: Dünya Sağlık Örgütü Önerileri” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3092143453_0002"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3092143453.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“İnternet bağımlılığının bağlanma stilleri, kişilik özellikleri, yalnızlık ve yaşam doyumu ile ilişkisi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4385734617_0096"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4385734617.pdf",
+        "page": 22
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Zihin engelliler sınıf öğretmenlerinin bireyselleştirilmiş eğitim programı (bep) hazırlamaya ilişkin görüşleri” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2785348486_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2785348486.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“TEPECİK-ÇİFTLİK NEOLİTİK TOPLULUĞUNDA SÜTTEN KESME SÜRECİNİN İNCELENMESİ” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2744554559_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2744554559.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Gebelikte Sağlıklı Yaşam Davranışları Ölçeği’nin geliştirilmesi ve geçerlik güvenirliği” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2981721067_0026"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2981721067.pdf",
+        "page": 3
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“BUDİZM’DE KADININ KONUMU” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W4313350330_0099"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4313350330.pdf",
+        "page": 14
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Sürdürülebilir Turizm Makalelerinin Bibliyometrik Analizi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2975303033_0049"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2975303033.pdf",
+        "page": 9
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“İKLİM DEĞİŞİKLİĞİ MÜZAKERELERİ: TÜRKİYE’NİN PARİS ANLAŞMASI’NI İMZA SÜRECİ” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2793262725_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2793262725.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Öğretmen Adaylarında Psikolojik Sağlamlık” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W1903952534_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W1903952534.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“1960’lara kadar Türkiye’de İlk Üniversitelerin Kuruluşları” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2943621990_0095"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2943621990.pdf",
+        "page": 8
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Kurumsal Sürdürülebilirlik Açısından Entegre Raporlamanın Önemi ve BIST Uygulamaları” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2791875007_0010"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2791875007.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“ENTROPİ TABANLI EDAS YÖNTEMİ İLE LOJİSTİK FİRMALARININ PERFORMANS ANALİZİ” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3186390463_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3186390463.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“İlköğretim Öğrencilerinin Zorbalığa Maruz Kalma Türünün ve Sıklığının Depresyon, Kaygı ve Benlik Saygısıyla İlişkisi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W1492421347_0006"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W1492421347.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Turizm Rehberliği Bölümü Öğrencilerinde Genel Öz Yeterlilik Algısı, Mesleki Kaygı ve Mesleği Yapma Niyeti İlişkisi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2994045438_0011"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2994045438.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Madde Güçlük İndeksi ve Madde Ayırt Edicilik İndeksine Dayalı Çeldirici Analizi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2996804995_0042"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2996804995.pdf",
+        "page": 4
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Öğretmen Yetiştiren Lisans Programlarındaki Öğretmen Adaylarının E-öğrenmeye Hazır Bulunuşluklarının İncelenmesi: Hacettepe Üniversitesi Örneği” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2971636577_0049"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2971636577.pdf",
+        "page": 8
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Hemşirelik öğrencilerinde Beyin Göçüne Yönelik Tutum Ölçeği geliştirilmesi: güvenirlik ve geçerlik çalışması” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2890754432_0001"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2890754432.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Sosyal Bilgiler Ders Kitaplarında Afet Bilinci ve Eğitimi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W3107391434_0178"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3107391434.pdf",
+        "page": 24
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Öğretmen Adaylarının Dijital Okuryazarlık Öz-yeterlilik Becerilerinin Farklı Değişkenler Açısından İncelenmesi” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2922175460_0001"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2922175460.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Psikolojik Sermayenin İşe Yabancılaşmaya Etkisinde Örgütsel Desteğin Aracılık Rolü” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2565346724_0044"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2565346724.pdf",
+        "page": 6
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Evden uzakta olmak: Sığınmacıların/mültecilerin psikolojik sorunları ve alınacak önlemler” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2754284972_0087"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2754284972.pdf",
+        "page": 7
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“1944 IRKÇILIK-TURANCILIK DAVASI VE BASINDAKİ TARTIŞMALAR” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W1594732853_0020"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W1594732853.pdf",
+        "page": 4
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“DİJİTAL BAĞIMLILIĞIN DİJİTAL KÜLTÜRE DÖNÜŞMESİ: NETLESSFOBİ” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2616123248_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2616123248.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“Sosyal Medya Çağında Kuşakların Sosyal Medya Kullanımı ve Değerlerine Yönelik Bir Dizi Ölçek Geliştirme Çalışması” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2954670000_0071"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2954670000.pdf",
+        "page": 12
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“A Case of Late-Onset Genital Apocrine Chromhidrosis” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2607808153_0005"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2607808153.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "“YENİLENEBİLİR ENERJİ TÜKETİMİ İLE EKONOMİK BÜYÜME ARASINDA NEDENSELLİK İLİŞKİSİ: TÜRKİYE ÖRNEĞİ” makalesinin temel amaci nedir?",
+    "language": "tr",
+    "relevant_chunk_ids": [
+      "openalex_W2799967312_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2799967312.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Towards the Study of Morphological Processing of the Tangkhul Language”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2006.16212v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2006.16212v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Post-Truth Kavramı Üzerine Yapılan Çalışmaların VOSviewer ile Bibliyometrik Analizi”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4382502890_0044"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W4382502890.pdf",
+        "page": 6
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Utilizing Metadata for Better Retrieval-Augmented Generation”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2601.11863v1_0012"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2601.11863v1.pdf",
+        "page": 3
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Generating Answer Candidates for Quizzes and Answer-Aware Question Generators”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2108.12898v1_0004"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2108.12898v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “LLandMark: A Multi-Agent Framework for Landmark-Aware Multimodal Interactive Video Retrieval”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2603.02888v1_0002"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2603.02888v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Financial Effects of COVID 19 Pandemic: Application of BIST Manufacturing Sector”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4396510968_0001"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4396510968.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Supervising the Centroid Baseline for Extractive Multi-Document Summarization”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2311.17771v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2311.17771v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Türkçe Dersi Öğretim Programlarının Karşılaştırmalı Analizi (2009-2017-2019)”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W3012545342_0244"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3012545342.pdf",
+        "page": 24
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Designing AI Systems that Augment Human Performed vs. Demonstrated Critical Thinking”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2504.14689v1_0038"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2504.14689v1.pdf",
+        "page": 5
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Okul öncesi dönem çocuklarının zihin kuramı ve sosyal problem çözme becerileri arasındaki ilişkinin incelenmesi”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W2920827898_0002"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2920827898.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Multilingual Word Error Rate Estimation: e-WER3”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2304.00649v1_0002"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2304.00649v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Pandemilere Antropolojik Bakış: Koronavirüs (Covid-19) Örneği”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W3025991341_0023"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W3025991341.pdf",
+        "page": 3
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Bibliometric-enhanced Information Retrieval: 2nd International BIR Workshop”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1501.02646v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1501.02646v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “FinLFQA: Evaluating Attributed Text Generation of LLMs in Financial Long-Form Question Answering”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2510.06426v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2510.06426v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “DS@GT at TREC TOT 2025: Bridging Vague Recollection with Fusion Retrieval and Learned Reranking”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2601.15518v2_0072"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2601.15518v2.pdf",
+        "page": 7
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Sağlık Okuryazarlığının Sağlık İletişimi Sorunlarına Etkisi: Manisa İli İçin Değerlendirme”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4377018135_0049"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4377018135.pdf",
+        "page": 5
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “İşletme Alanında Yeşil Girişimcilik Konusunda Yayınlanmış Makalelerin Bilim Haritalama Teknikleri ile Bibliyometrik Analizi”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4415800528_0001"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4415800528.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Türkiye’de Demografik Dönüşüm Sürecine Kuramsal Bir Bakış: Temel Nüfus Parametrelerinden Sosyal Sonuçlara”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4414470851_0197"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4414470851.pdf",
+        "page": 33
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Towards Better Instruction Following Retrieval Models”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2505.21439v1_0025"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2505.21439v1.pdf",
+        "page": 3
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Din ve Psikoloji Arasındaki Uçurum Gerçekten Ne Kadar Derin? Psikoterapilerdeki Dini İzler”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W2905527570_0023"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2905527570.pdf",
+        "page": 4
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Conditions for Catastrophic Forgetting in Multilingual Translation”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2510.19546v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2510.19546v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Sürdürülebilir Havaalanı Uygulamaları: Enerji Verimliliği ve Karbon Ayak İzi Azaltma Stratejileri”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4406609250_0140"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4406609250.pdf",
+        "page": 14
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Satisfactory Medical Consultation based on Terminology-Enhanced Information Retrieval and Emotional In-Context Learning”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2503.17876v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2503.17876v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “DOME: Recommendations for supervised machine learning validation in biology”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2006.16189v4_0004"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2006.16189v4.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Duygusal Zekâ Özelliği Ölçeği–Kısa Formu: Geçerlik ve Güvenirlik Çalışması”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W1825062449_0001"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W1825062449.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “The Bırth Satısfactıon Scale: Turkısh Adaptatıon, Valıdatıon And Relıabılıty Study”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W3088283970_0011"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3088283970.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Artroskopik ön çapraz bağ onarımı için hamstring tendon otogreftine kıyasla kuadriseps tendon kullanımı: Klinik sonuçların karşılaştırmalı analizi”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W2434792386_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2434792386.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Wikipedia Citations: Reproducible Citation Extraction from Multilingual Wikipedia”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2406.19291v1_0093"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2406.19291v1.pdf",
+        "page": 9
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Time, Tense and Aspect in Natural Language Database Interfaces”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "cmp-lg_9803002v1_0003"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\cmp-lg_9803002v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Farklı meslek grubu adaylarının yapay zekâ teknolojisine yönelik kaygı seviyesinin incelenmesi”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4312048110_0035"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W4312048110.pdf",
+        "page": 5
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Eğitimde Yapay Zekâ Üzerine Gerçekleştirilmiş Araştırmalardaki Eğilimlerin İncelenmesi”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1404.7099v1_0019"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1404.7099v1.pdf",
+        "page": 3
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “PROBLEME DAYALI ÖĞRENME YAKLAŞIMINA GÖRE HAZIRLANAN OKUL ÖNCESI STEM ETKİNLİKLERİNİN ÇOCUKLARIN PROBLEM ÇÖZME BECERİLERİ ÜZERİNDEKİ ETKİSİNİN İNCELENMESİ”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W3202009879_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3202009879.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Problemli Medya Kullanım Ölçeği Türkçe formunun geçerlik güvenirlik çalışması: Çocuklarda ekran bağımlılığı ölçeği ebeveyn formu”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W3110370044_0085"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W3110370044.pdf",
+        "page": 11
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Second Place Solution of WSDM2023 Toloka Visual Question Answering Challenge”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2407.04255v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2407.04255v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “ESG Performansı ile Borç Maliyeti Arasındaki İlişki Üzerine Bir Araştırma”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4327589669_0002"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4327589669.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Envisioning the Next-Gen Document Reader”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2302.07492v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2302.07492v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “MuMUR : Multilingual Multimodal Universal Retrieval”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2208.11553v7_0015"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2208.11553v7.pdf",
+        "page": 3
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Tüketim Kültüründe Beslenme: Sağlıklı / Sağlıksız Yiyecekler”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W3069562932_0030"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3069562932.pdf",
+        "page": 5
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “ACTFL Proficiency Guidelines 2024”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4403293835_0007"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W4403293835.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Ragas: Automated Evaluation of Retrieval Augmented Generation”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2309.15217v2_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2309.15217v2.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Sequence-aware multimodal page classification of Brazilian legal documents”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2207.00748v2_0064"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2207.00748v2.pdf",
+        "page": 9
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Okul öncesi dönem 48-66 ay çocuklarına Etkileşimli Kitap Okuma Programı’nın yazı farkındalığına etkisinin incelenmesi”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W2799448715_0001"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2799448715.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Situated Data, Situated Systems: A Methodology to Engage with Power Relations in Natural Language Processing Research”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2011.05911v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2011.05911v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Icon Based Information Retrieval and Disease Identification in Agriculture”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1404.1664v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1404.1664v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Üniversite Öğrencilerinin Siber Aylaklık Seviyelerini Yordayan Faktörler”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W2898369260_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W2898369260.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Çok kriterli karar verme analizi ile elektrik üretim şirketlerinin finansal performans analizi: Entropi tabanlı Cocoso yöntemi”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W3176125254_0001"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W3176125254.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “DeText: A Deep Text Ranking Framework with BERT”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2008.02460v1_0077"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2008.02460v1.pdf",
+        "page": 7
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Evaluation of internet addiction in a group of high school students: a cross-sectional study / Bir grup lise öğrencisinde internet bağımlılığı değerlendirmesi: Kesitsel bir çalışma”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W2152207250_0006"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2152207250.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “MUST-RAG: MUSical Text Question Answering with Retrieval Augmented Generation”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2507.23334v2_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2507.23334v2.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Editorial for the Bibliometric-enhanced Information Retrieval Workshop at ECIR 2014”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1404.7099v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1404.7099v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Where Do Your Citations Come From? Citation-Constellation: A Free, Open-Source, No-Code, and Auditable Tool for Citation Network Decomposition with Complementary BARON and HEROCON Scores”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2603.24216v1_0120"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2603.24216v1.pdf",
+        "page": 19
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Attention on Attention: Architectures for Visual Question Answering (VQA)”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1803.07724v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1803.07724v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Erken Çocukluk Eğitiminde İklim Değişikliği”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4318038006_0112"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4318038006.pdf",
+        "page": 12
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Neural ranking models for document retrieval”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2102.11903v2_0019"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2102.11903v2.pdf",
+        "page": 3
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “UZAKTAN EĞİTİM ÖĞRENCİLERİNİN UZAKTAN EĞİTİME YÖNELİK ALGILARI: BİR METAFOR ANALİZİ”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W1557124198_0007"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W1557124198.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “SemEval-2017 Task 3: Community Question Answering”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1912.00730v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1912.00730v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Acronym Identification and Disambiguation Shared Tasks for Scientific Document Understanding”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2012.11760v4_0016"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2012.11760v4.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “PyThaiNLP: Thai Natural Language Processing in Python”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2312.04649v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2312.04649v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Sosyal Bilgiler Dersi Öğretim Programı Kazanımlarının Revize Edilmiş Bloom Taksonomisine Göre Analizi”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W2945848926_0023"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2945848926.pdf",
+        "page": 4
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “On Single and Multiple Representations in Dense Passage Retrieval”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2108.06279v2_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2108.06279v2.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “BIST Enerji Endeksi Şirketlerinin LOPCOW-CRITIC Tabanlı CoCoSo Yöntemleri ile Finansal Performans Analizi”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4396510968_0138"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4396510968.pdf",
+        "page": 17
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Citation Failure: Definition, Analysis and Efficient Mitigation”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2510.20303v2_0027"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2510.20303v2.pdf",
+        "page": 3
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Sensör işaretlerinden cinsiyet tanıma için yerel ikili örüntüler tabanlı yeni yaklaşımlar”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2603.24216v1_0206"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2603.24216v1.pdf",
+        "page": 27
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Summarization-based Data Augmentation for Document Classification”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2312.00513v1_0009"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2312.00513v1.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “SUper Team at SemEval-2016 Task 3: Building a feature-rich system for community question answering”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2109.15120v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2109.15120v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “A Benchmark Study of Machine Learning Models for Online Fake News Detection”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1905.04749v2_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1905.04749v2.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “ALERT-Transformer: Bridging Asynchronous and Synchronous Machine Learning for Real-Time Event-based Spatio-Temporal Data”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2402.01393v3_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2402.01393v3.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Document Layout Annotation: Database and Benchmark in the Domain of Public Affairs”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2306.10046v2_0041"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2306.10046v2.pdf",
+        "page": 7
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Müzikle Tedavi: Tarihi, Gelişimi, Bağımlılıklarda Uygulanışı Ve Türkiye’deki Müzik Terapi Uygulamaları”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W3176158141_0117"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3176158141.pdf",
+        "page": 17
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “METAVERSE: 'DİJİTAL BÜYÜK PATLAMADA FIRSATLAR VE ENDİŞELERE YÖNELİK ALGILAR”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4205200277_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W4205200277.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “An Automated Multiple-Choice Question Generation Using Natural Language Processing Techniques”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2103.14757v1_0055"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2103.14757v1.pdf",
+        "page": 11
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Keyword Extraction in Scientific Documents”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2207.01888v2_0027"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2207.01888v2.pdf",
+        "page": 3
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Akademisyenlerin Sağlık Anksiyeteleri İle Siberkondri Düzeyleri Arasındaki İlişkinin İncelenmesine Yönelik Bir Araştırma”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4210984242_0051"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4210984242.pdf",
+        "page": 5
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Multi-Document Summarization with Determinantal Point Processes and Contextualized Representations”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1910.11411v1_0008"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1910.11411v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Yapay Zekâ Sosyolojisi Üzerine Bir Değerlendirme”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4388006901_0115"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4388006901.pdf",
+        "page": 22
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Comparison of Bread Wheat Genotypes for Leaf Rust Resistance Genes”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W3008151037_0045"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W3008151037.pdf",
+        "page": 6
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Classification of Knee Osteoarthritis Severity by Transfer Learning from X-Ray Images”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4400932179_0108"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4400932179.pdf",
+        "page": 13
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Akıllı Malzemeler üzerine derleme: araştırmalar ve uygulamaları”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W2976350270_0006"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W2976350270.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Zero-Shot Complex Question-Answering on Long Scientific Documents”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2503.02695v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2503.02695v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Yalnızlıkla Başa Çıkma: Yalnızlık, Dini Başa Çıkma, Dindarlık, Hayat Memnuniyeti ve Sosyal Medya Kullanımı”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W2807623855_0005"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2807623855.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Riddle Me This! Stealthy Membership Inference for Retrieval-Augmented Generation”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2502.00306v2_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2502.00306v2.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Automated Literature Review Using NLP Techniques and LLM-Based Retrieval-Augmented Generation”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2411.18583v1_0021"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2411.18583v1.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Challenges Encountered in Turkish Natural Language Processing Studies”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2101.11436v1_0002"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2101.11436v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Improving the Robustness of Dense Retrievers Against Typos via Multi-Positive Contrastive Learning”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2403.10939v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2403.10939v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “The Citation Impacts and Citation Environments of Chinese Journals in Mathematics”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "0911.3091v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\0911.3091v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Streamlining and standardizing software citations with The Software Citation Station”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2406.04405v2_0003"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2406.04405v2.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Modular Mechanistic Networks: On Bridging Mechanistic and Phenomenological Models with Deep Neural Networks in Natural Language Processing”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1807.09844v2_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1807.09844v2.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “KA-Sİ Çocuk ve Ergenler İçin Empatik Eğilim Ölçeği: Geliştirilmesi Geçerlik ve Güvenirlik Çalışması”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W3110370044_0076"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W3110370044.pdf",
+        "page": 10
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Antioxidant activity of silver nanoparticles synthesized from Tagetes erecta L. leaves”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4200098626_0021"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W4200098626.pdf",
+        "page": 2
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Engineering the RAG Stack: A Comprehensive Review of the Architecture and Trust Frameworks for Retrieval-Augmented Generation Systems”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2601.05264v1_0199"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2601.05264v1.pdf",
+        "page": 43
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Instructive Dialogue Summarization with Query Aggregations”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2310.10981v3_0026"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2310.10981v3.pdf",
+        "page": 3
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Uterus kanser insidansı ve mortalitesi, ve dünyada İnsani Gelişme İndeksi ile ilişkisi”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W2654909602_0009"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2654909602.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “FASTUS: A Cascaded Finite-State Transducer for Extracting Information from Natural-Language Text”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "cmp-lg_9705013v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\cmp-lg_9705013v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Intelligent Interaction Strategies for Context-Aware Cognitive Augmentation”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2504.13684v1_0022"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2504.13684v1.pdf",
+        "page": 3
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Türkiye’de Kültürel Sermayenin Öğrenim Başarısı Üzerine Etkisi”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W2899302410_0002"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2899302410.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Yerel lezzet turları örneğinde Slow Food Hareketi”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W4382933729_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W4382933729.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Factor Analysis on Citation, Using a Combined Latent and Logistic Regression Model”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "1912.00524v1_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\1912.00524v1.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “Lise Öğrencilerinin Sosyal Medya Bağımlılıkları”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W2794441033_0001"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\openalex_W2794441033.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “1847-1848 KOLERA SALGINI VE OSMANLI COĞRAFYASINDAKİ ETKİLERİ”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "openalex_W2884236822_0223"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\tr\\openalex_W2884236822.pdf",
+        "page": 31
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  },
+  {
+    "question": "What is the main contribution of the paper “An In-depth Analysis of Passage-Level Label Transfer for Contextual Document Ranking”?",
+    "language": "en",
+    "relevant_chunk_ids": [
+      "2103.16669v3_0000"
+    ],
+    "relevant_sources": [
+      {
+        "source": "C:\\Users\\birca\\OneDrive\\Desktop\\AcademIQ\\AcademIQ\\data\\raw\\en\\2103.16669v3.pdf",
+        "page": 1
+      }
+    ],
+    "reference_answer": "",
+    "auto": true
+  }
+]

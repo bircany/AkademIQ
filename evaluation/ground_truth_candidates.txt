@@ -1,0 +1,179 @@
+[01] 2302.08893v4_0015 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2302.08893v4.pdf | lang=en
+. Finally, we will identify potential future research directions in this area. This survey comprehensively explores various facets of active learning, encompassing both theoretical foundations and practical challenges. By delving into this review, we aim to shed light on pertinent research questions, including: 1. Query strategy. What sampling strategy should be used to maximize learning efficiency in a streaming context? 2. Timing of queries
+
+[02] 2105.14013v1_0060 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2105.14013v1.pdf | lang=en
+action of hdaci and dna methylation inhibitors ( dnmti ) has been reported, making combined treatment an attractive choice for cancer therapy.The mechanism of inhibition of dna methyltransferase inhibitors are known to reactivate silenced genes; including 5-azacytidine and 2- ( 1h ) -pyrimidinone riboside ( zebularine ).Synthesis of oligonucleotide inhibitors of dna ( cytosine-c5 ) methyltransferase containing 5-azacytosine is likely to involve methyl transfer to the inhibitor
+
+[03] 2601.05264v1_0355 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2601.05264v1.pdf | lang=en
+. 2025. [Online]. Available: https://galileo.ai/blog/bert-score-e xplained-guide [108] “Bert Score for Contextual Similarity for RAG Evaluation,” YouTube, Nov. 2023. [Online]. Available: https://www.youtube.com/watch?v=7A Vjk2k8Mbs [109] “OmniEval: An Omnidirectional and Automatic RAG Evaluation Benchmark in Financial Domain,” Hugging Face Papers, Jun. 2025. [Online]. Available: https://huggingface.co/papers/2412.13018 [110] “Evaluate and Optimize RAG Applications - Galileo,” Galileo Docu74
+
+[04] 1601.04605v1_0126 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1601.04605v1.pdf | lang=en
+. Related work on using Markov chains to measure the utility of rankings at each time step is a potential method for evaluating DIR problems [11]. Further to this, the identification of the dynamic IR framework as a POMDP raises the possibility of using established techniques such as the Witness algorithm [23] to find optimal action policies. Also, the performance of the PRP under results diversification is well-reported in the static frameworks quantum-PRP [38] and the portfolio theory of IR [3
+
+[05] 2108.12898v1_0051 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2108.12898v1.pdf | lang=en
+Acknowledgments This research is partially funded via Project UNITe by the OP “Science and Education for Smart Growth” and co-funded by the EU through the ESI Funds under GA No. BG05M2OP001-1.0010004. References Hangbo Bao, Li Dong, Furu Wei, Wenhui Wang, Nan Yang, Xiaodong Liu, Yu Wang, Jianfeng Gao, Songhao Piao, Ming Zhou, and Hsiao-Wuen Hon. 2020. Unilmv2: Pseudo-masked language models for unified language model pre-training
+
+[06] 2509.08759v3_0193 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2509.08759v3.pdf | lang=en
+. The performances of all tested models applied to each PDE are reported in Tables 5–26. Table 4 shows the number of trainable parameters in each model for diﬀerent number of hidden units. The eﬀect of the number of sub–networks in approximating the solutions of the PDEs is shown in figure Fig. 9. To select the best hyperparameter combination for each model applied to each PDE, we performed a hierarchical statistical testing procedure
+
+[07] 2201.12150v2_0128 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2201.12150v2.pdf | lang=en
+. A considerable number of different parametric models have been proposed over time for this task. To our knowledge, the first proposal of such classes was made, apparently independently, by Cortes et al (1993) and John and Langley (1996) with the three-parametric inverse power law (IPL) µa,b = α + βb−γ, (6) where the parameters α, β, γ > 0 need to be optimised to fit the learning curve for learner a
+
+[08] 2302.08893v4_0309 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2302.08893v4.pdf | lang=en
+. In these circumstances, a prequential evaluation scheme can be more useful to monitor the evolution of the prediction error over time (Su´arez-Cetrulo et al, 2021; Cerqueira et al, 2020; Tieppo et al, 2022; Cacciarelli and Boresta, 2021). In online learning, prequential evaluation is also referred to as test-thentrain approach, and it involves using each incoming instance first to measure the prediction error, and then to be included in the training set (Su´arez-Cetrulo et al, 2023)
+
+[09] 2201.12150v2_0427 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2201.12150v2.pdf | lang=en
+. In: Knowledge Discovery in Databases: PKDD 2004, 8th European Conference on Principles and Practice of Knowledge Discovery in Databases. pp 161–172 Frey LJ, Fisher DH (1999) Modeling decision tree performance with the power law. In: Proceedings of the Seventh International Workshop on Artificial Intelligence and Statistics, AISTATS 1999 F¨urnkranz J, Petrak J (2001) An evaluation of landmarking variants
+
+[10] 1811.08772v1_0135 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1811.08772v1.pdf | lang=en
+22 Sean MacAvaney et al. 14. Levy O., Goldberg Y. (2014) Dependency-based word embeddings. In: ACL 2014 15. Lin X., Lam W. (2017) CUIS team for TREC 2017 CAR track. In: TREC 2017 16. MacAvaney S., Hui K., Yates A. (2017) An approach for weakly-supervised deep information retrieval. NeuIR@SIGIR 2017 17. MacAvaney S., Yates A., Hui K. (2017) Contextualized PACRR for complex answer retrieval. In: TREC 2017 18. MacAvaney S., Yates A., Cohan A., Soldaini L., Hui K., Goharian N., Frieder O
+
+[11] 2201.12150v2_0047 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2201.12150v2.pdf | lang=en
+Springer Nature 2021 LATEX template 8 Learning Curves for Decision Making 0 1000 2000 3000 Size n of the training set dtr 0.125 0.150 0.175 0.200 error rate Empirical Sample-Wise Learning Curves RF NN SVM 0 50 100 150 200 250 Iteration t (trees/epochs/optimization iterations) error rate Empirical Iteration-Wise Learning Curves RF NN SVM Fig. 3: Empirical learning curves for the waveform dataset. Left: sample-wise curves at different training set sizes up to 80% of the data
+
+[12] 2601.05264v1_0373 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2601.05264v1.pdf | lang=en
+. 16, 2024. [Online]. Available: https://openreview.net/forum?id=6BaoWMpHvQ [145] “Navigating Trust in Retrieval-Augmented AI: A Comprehensive Survey,” Dev.to, Sep. 17, 2024. [Online]. Available: https://dev.to/mikeyou ng44/navigating-trust-in-retrieval-augmented-ai-a-comprehensi ve-survey-4pif [146] J. Wei et al., “AlignRAG: An Adaptable Framework for Resolving Misalignments in Retrieval-Aware Reasoning of RAG,” arXiv preprint arXiv:2504.14858, 2024. [Online]
+
+[13] 2312.00513v1_0016 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2312.00513v1.pdf | lang=en
+. 3.1 Summarization-based data augmentation In SUMMaug, a summarization model M is used to generate pseduo, easy-to-learn examples for document classification. In this study, we apply an off-the-shelf summarization model, M, to each training pair {x, y}, where x denotes the document and y denotes the label, and then obtain a concise summary of x, namely, ˆx = M(x). An issue here is how to determine the label for the generated concise summary, ˆx
+
+[14] 1912.00730v1_0146 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1912.00730v1.pdf | lang=en
+. In Proceedings of the 23rd Annual International ACM SIGIR Conference on Research and Development in Information Retrieval. Athens, Greece, SIGIR ’00, pages 192–199. Daniele Bonadiman, Antonio Uva, and Alessandro Moschitti. 2017. Effective shared representations with multitask learning for community question answering. In Proceedings of the Conference of the European Chapter of the Association for Computational Linguistics. Valencia, Spain, pages 726–732
+
+[15] 2310.10981v3_0183 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2310.10981v3.pdf | lang=en
+Case #1 from TODSum Dialogue: User: Hi, can you help me plan my Cambridge trip? I need a train from London Kings Cross to Cambridge. Agent: I can help you with that. One leaves friday at 05:17, is that time okay for you? User: Actually, I need to leave Tuesday after 10:30. Agent: I have a train that leaves Tuesday at 11:17 that will arrive at 12:08. Would you like to make a reservation? User: Yes, please make a reservation for 6 people. I’ll need the reference number. Agent: I was able to book y
+
+[16] 2310.10981v3_0040 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2310.10981v3.pdf | lang=en
+. ### Input: {dialogue}.”, where output is the summary. To account for length-aware generations, we append “The generated summary should be around {summary length} words long.” to the original instruction. To enhance the generalizability across different dialogue types, we combine three dialogue summarization datasets to train a unified dialogue summarization model. From the synthesized QDS triples, we random sample 5k triples from each dataset. For length awareness, each sample is augmented onc
+
+[17] 2108.12898v1_0073 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2108.12898v1.pdf | lang=en
+. In Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence, IJCAI ’20, pages 3997–4003. Changchang Zeng, Shaobo Li, Qin Li, Jie Hu, and Jianjun Hu. 2020. A survey on machine reading comprehension—tasks, evaluation metrics and benchmark datasets. Applied Sciences, 10(21). Jingqing Zhang, Yao Zhao, Mohammad Saleh, and Peter J. Liu. 2020. PEGASUS: Pre-training with extracted gap-sentences for abstractive summarization.
+
+[18] 1811.08772v1_0138 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1811.08772v1.pdf | lang=en
+. In: TREC 2017 26. Pang L., Lan Y., Guo J., Xu J., Cheng X. (2016) A study of MatchPyramid models on ad-hoc retrieval. In: NeuIR at SIGIR 2016 27. Pang L., Lan Y., Guo J., Xu J., Xu J., Cheng X. (2017) DeepRank: A new deep architecture for relevance ranking in information retrieval. In: CIKM 2017 28. Sakai T., Kando N. (2008) On information retrieval metrics designed for evaluation with incomplete relevance assessments. Information Retrieval 11(5):447–470 29. Schuhmacher M., Dietz L., Ponzetto 
+
+[19] 2404.08628v1_0006 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2404.08628v1.pdf | lang=en
+the eﬀectiveness and eﬃciency of the transportation system (such as, the travel time between particular locations). However, accessibility provided a diﬀerent perspective, and while related to eﬀectiveness and eﬃciency, it takes a more abstracted or high level view on the evaluation of transportation systems, considering more general concerns relating to access, instead of focusing on specific instances
+
+[20] 2302.08893v4_0435 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2302.08893v4.pdf | lang=en
+. https://doi.org/10. 1109/TNNLS.2016.2614393 Mohamad S, Sayed-Mouchaweh M, Bouchachia A (2020) Online active learning for human activity recognition from sensory data streams. Neurocomputing 390:341–358. https://doi.org/10.1016/j.neucom.2019.08.092 Mohamadi S, Amindavar H (2020) Deep bayesian active learning, a brief survey on recent advances. URL https://arxiv.org/abs/2012.08044 Montgomery DC (2012) Design and Analysis of Experiments
+
+[21] 1601.04605v1_0101 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1601.04605v1.pdf | lang=en
+. 4.4 Experiment To gain insight into our application of the dynamic IR framework in the multi page search scenario, and to compare with the other theoretical frameworks, we conducted an experiment using the WT10g, AQUAINT and ClueWeb09 datasets, the details of which are included in Table 1. We chose these collections as they were designed for evaluating ranking and retrieval algorithms and were easily extended to the multi page problem
+
+[22] 2006.16189v4_0089 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2006.16189v4.pdf | lang=en
+Author contributions IW, DF, JH, FP and SCET guided the development, writing and final edits. All members of the ELIXIR machine learning focus group contributed to the discussions leading to the recommendations and writing of the manuscript. Competing interests The authors declare no competing interests. Acknowledgements The work of the ML focus group was funded by ELIXIR, the Research infrastructure for life-science data
+
+[23] 2302.08893v4_0002 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2302.08893v4.pdf | lang=en
+. Annotating each observation can be time-consuming and costly, making it difficult to obtain large amounts of labeled data. To overcome this issue, many active learning strategies have been proposed in the last decades, aiming to select the most informative observations for labeling in order to improve the performance of machine learning models. These approaches can be broadly divided into two categories: static pool-based and stream-based active learning
+
+[24] 1705.05172v1_0075 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1705.05172v1.pdf | lang=en
+. Note that we use the Euclidean distance for the drive here (i.e. Dt = ||H⋆−Ht||2), while the text describes the L1-norm example (i.e. Dt = ||H⋆−Ht||1, equation 6). We are free to choose any distance metric in homeostatic space. After taking an action the new homeostatic status becomes Ht+1 (green), in this case bringing both homeostatic levels closer to their set point. The diﬀerence between the drives at both timepoints has been associated to reward and joy (see Section 6.1)
+
+[25] 2306.10046v2_0095 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2306.10046v2.pdf | lang=en
+DLA: Database and Benchmark in the Domain of Public Affairs 15 18. Sah, A., et al.: Text and non-text recognition using modified HOG descriptor. In: Proceedings of the IEEE Calcutta Conference. pp. 64–68 (2017) 19. Serna, I., et al.: Sensitive Loss: Improving accuracy and fairness of face representations with discrimination-aware deep learning. Artificial Intelligence 305 (2022) 20. Soto, C., Yoo, S.: Visual detection with context for document layout analysis. In: EMNLP-IJCNLP. pp. 3464–3470 (20
+
+[26] 2110.01159v2_0076 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2110.01159v2.pdf | lang=en
+. I purchased a 14k solid rose gold nose hoop (20g). Figure 7: A sample from TLDRHQ test set along with the model generated summaries. Underlined text in source shows the important regions of the source for generating TLDR summary. 7 Conclusion In this paper, we proposed two large-scale summarization datasets called TLDR9+, and TLDRHQ. The TLDR9+ dataset contains over 9 millions Reddit post-TLDR instances
+
+[27] 2306.10046v2_0025 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2306.10046v2.pdf | lang=en
+. They used the running length algorithm [22] to detect regions of information in grayscale images, and detect blocks as regions connected after a 3 × 3 dilatation operation. Then, the network classifies the blocks using both vertical and horizontal projections of these blocks. 3 Semiautomatic Document Layout Annotation In this Section, we will present the Public Affairs Layout (PAL) Database, a new database for DLA in the legal domain, with special focus in official docu5 https://github.com/eus
+
+[28] 2507.03479v1_0077 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2507.03479v1.pdf | lang=en
+. Association for Computing Machinery, New York, NY, USA, 1823–1832. https://doi.org/10.1145/3340531.3411999 [55] Huaqin Zhao, Zhengliang Liu, Zihao Wu, Yiwei Li, Tianze Yang, Peng Shu, Shaochen Xu, Haixing Dai, Lin Zhao, Hanqi Jiang, Yi Pan, Junhao Chen, Yifan Zhou, Gengchen Mai, Ninghao Liu, and Tianming Liu. 2024. Revolutionizing Finance with LLMs: An Overview of Applications and Insights. CoRR (2024). arXiv:2401.11641 [cs.CL] https://arxiv.org/abs/2401.11641
+
+[29] 2312.00513v1_0058 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2312.00513v1.pdf | lang=en
+. In Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing, pages 5941–5953, Online and Punta Cana, Dominican Republic. Association for Computational Linguistics. Yinhan Liu, Myle Ott, Naman Goyal, Jingfei Du, Mandar Joshi, Danqi Chen, Omer Levy, Mike Lewis, Luke Zettlemoyer, and Veselin Stoyanov. 2019. RoBERTa: A robustly optimized bert pretraining approach. arXiv preprint arXiv:1907.11692. Andrew L. Maas, Raymond E. Daly, Peter T. Pham, Dan Huang, Andrew Y
+
+[30] 2201.12150v2_0059 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2201.12150v2.pdf | lang=en
+. Therefore, one could argue that the utility curve U is obtained by passing the learning curve to the utility function alongside other parameters that influence the utility, most notably the cost of acquiring new instances and the cost to train a model on the respective dataset size. The learning curves associated with utility costs are visualised in Fig. 4 (orange) and compared to a normal learning curve
+
+[31] 2503.17876v1_0020 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2503.17876v1.pdf | lang=en
+. Be sure to pay attention to oral hygiene during wearing braces. 😭 Negative 𝐹𝑙𝑎𝑔= 1 📖 Endodontics Rehabilitation medicine < fixed retainer > Retrieval 📰 The association of orthodontic treatment and fixed retainers with gingival health Fig. 1. An example of model responses, which involves retrieving information about dental treatments, processing inquiries about these treatments, and identifying the emotional tone of the information presented
+
+[32] 2507.23334v2_0006 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2507.23334v2.pdf | lang=en
+. Developing a robust text-only music QA framework is therefore a key step 1 ejmj63@kaist.ac.kr 2 seungheondoh@kaist.ac.kr 3 juhan.nam@kaist.ac.kr toward improving the adaptability of LLMs in the music domain. Traditionally, domain adaptation of LLMs has often been achieved by fine-tuning them on domain-specific data [1–3]. However, this approach faces challenges in securing high-quality training data, and as model size increases, the training time and cost also rise significantly
+
+[33] 1912.02145v1_0024 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1912.02145v1.pdf | lang=en
+. In contrast, the SQuAD (Rajpurkar et al., 2016) fine-tuned model achieves the best results on both in and out-domain “Macro-Average” Exact Match. Of the models with multi-domain pre-fine-tuning NewsQA, SearchQA, and TriviaQA performed the worst on the out-domain (O) Macro-Average. As such we modified our sampling distribution to avoid oversampling them and risk degrading generalization performance. This risk is particularly prevalent for SearchQA, the largest dataset by number of examples
+
+[34] 1912.02145v1_0036 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1912.02145v1.pdf | lang=en
+. Leveraging the same open-sourced TensorFlow NMT codebase,3 we train an 8-layer seq2seq model with attention on the WMT16 News EnglishGerman task, obtaining a BLEU score of 28.0 for translating from English to German and 25.7 for German to English, when evaluated on the newstest2015 dataset. We selected German as our back-translation language due to ease of reproducibility, given the public benchmarks published in the nmt repository
+
+[35] 2601.05264v1_0106 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2601.05264v1.pdf | lang=en
+. The system includes auto-tuning capabilities with automatic discovery of entity types from sample content and compilation of domain-specific prompts, which minimize the need for manual configuration [63]. 5.4 Hybrid Sparse-Dense RAG: Optimal Retrieval Balance Hybrid Sparse-Dense RAG architectures continuously surpass single-method approaches by integrating BM25's lexical accuracy with dense vector semantics [64], [65]
+
+[36] 2303.15563v1_0122 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2303.15563v1.pdf | lang=en
+. Nature Machine Intelligence, 4(10):807–809, 2022. Justus Wolff, Julian Matschinske, Dietrich Baumgart, Anne Pytlik, Andreas Keck, Arunakiry Natarajan, Claudio E von Schacky, Josch K Pauling, and Jan Baumbach. Federated machine learning for a facilitated implementation of artificial intelligence in healthcare–a proof of concept study for the prediction of coronary artery calcification scores. Journal of Integrative Bioinformatics, 19(4), 2022
+
+[37] 2403.13468v1_0060 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2403.13468v1.pdf | lang=en
+. – Fine-tuned. We fine-tuned the base models with the training data with a batch size of 32 and a learning rate of 10−6 for 10 epochs. All the other training hyper-parameters are taken from their original settings. – Random gating (RND-G). We use randomly generated weights to merge specializers’ outputs. This baseline is introduced to assess the benefits of our supervised gating function. All other DESIRE-ME settings are unchanged. 4.2 Results and Discussion Answering RQ1
+
+[38] 1601.03541v2_0085 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1601.03541v2.pdf | lang=en
+. Freya: An interactive way of querying linked data using natural language. In The Semantic Web: ESWC 2011 Workshops, pages 125–138. Springer, 2012. [16] Jeremy Debattista, S¨oren Auer, and Christoph Lange. Luzzu – a framework for linked data quality analysis. In Semantic Computing, 2016. [17] Xin Dong and Alon Halevy. Indexing dataspaces. In Proceedings of the 2007 ACM SIGMOD international conference on Management of data, pages 43–54. ACM, 2007
+
+[39] 1912.00730v1_0037 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1912.00730v1.pdf | lang=en
+Yet another research direction has been on using machine translation models as features for question-answer similarity (Berger et al., 2000; Echihabi and Marcu, 2003; Jeon et al., 2005; Soricut and Brill, 2006; Riezler et al., 2007; Li and Manandhar, 2011; Surdeanu et al., 2011; Tran et al., 2015; Hoogeveen et al., 2016a; Wu and Zhang, 2016), e.g., a variation of IBM model 1 (Brown et al., 1993), to compute the probability that the question is a “translation” of the candidate answer
+
+[40] 2309.15217v2_0048 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2309.15217v2.pdf | lang=en
+. We found context relevance to be the hardest quality dimension to evaluate. In particular, we observed that ChatGPT often struggles with the task of selecting the sentences from the context that are crucial, especially for longer contexts. 6 Conclusions We have highlighted the need for automated reference-free evaluation of RAG systems. In particular, we have argued the need for an evaluation framework that can assess faithfulness (i.e
+
+[41] 2303.15563v1_0091 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2303.15563v1.pdf | lang=en
+. arXiv preprint arXiv:2010.11929, 2020. Qi Dou, Tiffany Y So, Meirui Jiang, Quande Liu, Varut Vardhanabhuti, Georgios Kaissis, Zeju Li, Weixin Si, Heather HC Lee, Kevin Yu, et al. Federated deep learning for detecting covid-19 lung abnormalities in ct: a privacy-preserving multinational validation study. NPJ digital medicine, 4 (1):60, 2021. Cynthia Dwork, Aaron Roth, et al. The algorithmic foundations of differential privacy. Foundations and Trends® in Theoretical Computer Science, 9(3–4):211–
+
+[42] 1708.07690v1_0030 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1708.07690v1.pdf | lang=en
+Model R-1 R-2 R-4 Centroid 36.03 7.89 1.20 LexRank 35.49 7.42 0.81 KLSum 37.63 8.50 1.26 CLASSY04 37.23 8.89 1.46 ICSI 38.02 9.72 1.72 Submodular 38.62 9.19 1.34 DPP 39.41 9.57 1.56 RegSum 38.23 9.71 1.59 Centroid 37.91 9.53 1.56 Centroid + N-first 38.04 9.56 1.56 Centroid + N-best 37.86 9.67 1.67 Centroid + new-tf-idf 38.27 9.64 1.54 Centroid + G 38.55 9.73 1.53 Centroid + G + N-first 38.85 9.86 1.62 Centroid + G + N-best 38.86 9.77 1.53 Centroid + G + new-tf-idf 39.11 9.81 1.58 Centroid - R 35
+
+[43] 2105.14013v1_0070 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2105.14013v1.pdf | lang=en
+12 Summary We designed an end-to-end pipeline improving upon a reference implementation of the BioASQ pipeline. Our experiments were focussed towards improving the feature extractor part of the pipeline and improving the understanding of overall pipeline. We obtained a significant result conclusion such as range of k value which is statistically significant. Our results provided insights into using wilcoxon test for significance testing in this task
+
+[44] 1707.01425v1_0070 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1707.01425v1.pdf | lang=en
+. Proceedings of NAACL-HLT, pages 596–606, Atlanta, Georgia (2013) 3. Awais Athar. Sentiment Analysis of Citations using Sentence Structure-Based Features. In Proceedings of the ACL-HLT 2011 Student Session, pages 81–87, Portland, USA (2011) 4. Niket Tandon and Ashish Jain. Citation Context Sentiment Analysis for Structured Summarization of Research Papers. Poster and Demo Track of the 35th German Conference on Artificial Intelligence (KI-2012), pp. 98-102 (2014) 5. Awais Athar
+
+[45] 1905.04749v2_0045 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1905.04749v2.pdf | lang=en
+Liar Liar1 is a publicly available dataset that has been used in [63]. It includes 12.8K human-labeled short statements from POLITIFACT.COM. It comprises six labels of truthfulness ratings: pants-fire, false, barely-true, half-true, mostly-true, and true. In our work, we try to differentiate real news from all types of hoax, propaganda, satire, and misleading news. Hence, we mainly focus on classifying news as real and fake. For the binary classification of news, we transform these labels into t
+
+[46] 2302.08893v4_0405 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2302.08893v4.pdf | lang=en
+. Proceedings of the IEEE Computer Society Conference on Computer Vision and Pattern Recognition https://doi.org/10.1109/CVPR. 2016.90 Hoang TN, Hong S, Xiao C, et al (2021) Aid: Active distillation machine to leverage pre-trained black-box models in private data settings. Proceedings of the Web Conference 2021 pp 3569–3581. https://doi.org/10. 1145/3442381.3449944 Hodges J, Lehmann E (1962) Rank methods for combination of independent experiments in analysis of variance
+
+[47] 2509.08759v3_0245 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2509.08759v3.pdf | lang=en
+Table 14: Poisson Equation with Vanilla Relu Nhidden LR Betas MSE ± SD MAE ± SD Max Error ± SD Epochs ± SD 2 0.001 (0.9, 0.999) (2.45 ± 0.00)E-01 (3.97 ± 0.00)E-01 (1.00 ± 0.00)E+00 10000 ± 0 (0.95, 0.97) (2.45 ± 0.00)E-01 (3.97 ± 0.00)E-01 (1.00 ± 0.00)E+00 10000 ± 0 (0.97, 0.95) (2.45 ± 0.00)E-01 (3.97 ± 0.00)E-01 (1.00 ± 0.00)E+00 10000 ± 0 0.005 (0.9, 0.999) (2.45 ± 0.00)E-01 (3.97 ± 0.00)E-01 (1.00 ± 0.00)E+00 10000 ± 0 (0.95, 0.97) (2.45 ± 0.00)E-01 (3.97 ± 0.00)E-01 (1.00 ± 0.00)E+00 1000
+
+[48] 2402.12317v2_0112 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2402.12317v2.pdf | lang=en
+. 2021a. Retrieval augmented code generation and summarization. In Findings of the Association for Computational Linguistics: EMNLP 2021, pages 2719–2734, Punta Cana, Dominican Republic. Association for Computational Linguistics. Md Rizwan Parvez, Wasi Uddin Ahmad, Saikat Chakraborty, Baishakhi Ray, and Kai-Wei Chang. 2021b. Retrieval augmented code generation and summarization. arXiv preprint arXiv:2108.11601.
+
+[49] 2509.08759v3_0220 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2509.08759v3.pdf | lang=en
+Table 9: Heat Equation with Vanilla Relu Nhidden LR Betas MSE ± SD MAE ± SD Max Error ± SD Epochs ± SD 2 0.001 (0.9, 0.999) (7.14 ± 1.11)E-02 (2.11 ± 0.11)E-01 (7.00 ± 0.74)E-01 10000 ± 0 (0.95, 0.97) (7.17 ± 1.14)E-02 (2.13 ± 0.13)E-01 (6.84 ± 0.61)E-01 10000 ± 0 (0.97, 0.95) (6.27 ± 0.88)E-02 (2.02 ± 0.15)E-01 (6.58 ± 0.51)E-01 10000 ± 0 0.005 (0.9, 0.999) (6.92 ± 1.12)E-02 (2.09 ± 0.11)E-01 (6.84 ± 0.61)E-01 10000 ± 0 (0.95, 0.97) (6.67 ± 0.88)E-02 (2.08 ± 0.11)E-01 (6.67 ± 0.18)E-01 10000 ± 
+
+[50] 2509.08759v3_0066 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2509.08759v3.pdf | lang=en
+. . . , xm) ∈[−π, π]m , n = (n1, n2, . . . , nm) ∈Zm and n · x represents their dot product. The analytical expression for calculating the Fourier coeﬃcients is cn = 1 (2π)m Z [−π,π]m f(x) e−in·x dx, although in this paper we are interested in approximating them numerically. Alternatively, the same series bfH can be expressed using real separable basis functions (products of the fundamental sine and cosine functions) as bfH(x) = X n∈Nm 0 h a(n) 1 cos(n1x1) cos(n2x2) . .
+
+[51] 1905.04749v2_0136 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1905.04749v2.pdf | lang=en
+. In this way, it is quite easy for clickbait news sources to attract people by publishing news claiming the invention of a vaccine for incurable diseases like terminal cancer. Hence, although in recent times the media has focused mostly on combating unauthentic political news, it should also pay attention to stop the proliferation of false health and research-related news for public safety. We can realize this lesson even better if we think of the impact of fake news during the current COVID-19
+
+[52] 2103.16669v3_0079 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2103.16669v3.pdf | lang=en
+. Along with queries, we also have a 528K document collection. We retrieve the top 1000 documents for each query using QLM (Strohman et al. 2005). 2. TREC-DL: The TREC-DL document ranking dataset is divided into training, development, and test set. The training set contains around 367K queries and test set contains 200 queries. We randomly select 2000 queries to build the training set. For each of these queries, the top 100 documents are retrieved using QLM1. 3
+
+[53] 2504.14689v1_0046 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2504.14689v1.pdf | lang=en
+. 2023. Co-writing with opinionated language models aﬀects users’ views. In Proceedings of the 2023 CHI conference on human factors in computing systems. 1–15. [14] Artur Klingbeil, Cassandra Grützner, and Philipp Schreck. 2024. Trust and reliance on AI—An experimental study on the extent and costs of overreliance on AI. Computers in Human Behavior 160 (2024), 108352. [15] Hao-Ping Hank Lee, Advait Sarkar, Lev Tankelevitch, Ian Drosos, Sean Rintel, Richard Banks, and Nicholas Wilson. 2025
+
+[54] 2310.10981v3_0153 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2310.10981v3.pdf | lang=en
+. Query: What does Byron invite Jacquenette to do tomorrow night? Summary: go over to the Workers Club for volleyball Filtered QDS Triples Query: What sport do Byron and Jacquenette decide to do? Reason for rejection: semantic-based filtering, duplicate question. Query: What sport do Byron and Jacquenette decide to do more of? Reason for rejection: text-based filtering, the answer may not be answerable
+
+[55] 2303.15563v1_0038 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2303.15563v1.pdf | lang=en
+. (2022) COVID-19 detection MobileNet-V2 COVID-19 X-ray Multi-class classification I Ë Accuracy, Recall, Precision, F1-score Ma et al. (2020) Heart and thyroid disease classification XGBoost UCI Heart Disease, Kaggle Hypothyroid Binary classification E Ë Accuracy Paul et al. (2021) Intensive Care Unit patient outcome LSTM MIMIC-III Binary classification E Ë Recall, AUROC, Precision Chen et al. (2022) Dermatology diagnostics SVM UCI Dermatology Multi-class classification E Ë Accuracy Baruch et al
+
+[56] 1705.05172v1_0222 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1705.05172v1.pdf | lang=en
+. Paper Emotion Elicitation Emotion Type Emotion Function (Gadanho and Hallam, 1998, 2001) Homeostasis: hunger, pain, restlessness, temperature, eating, smell, warmth, proximity Categorical: happiness, sadness, fear, anger Reward modification: positive emotion is reward (Gadanho, 2003) Homeostasis: energy, welfare, activity Dimensional: well-being Reward modification: delta well-being is reward (Cos et al, 2013) Homeostasis: hunger, tiredness, restlessness Categorical: hedonic value Reward modif
+
+[57] 1707.07062v1_0055 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1707.07062v1.pdf | lang=en
+. Kavita Ganesan, ChengXiang Zhai, and Jiawei Han. 2010. Opinosis: a graph-based approach to abstractive summarization of highly redundant opinions. In Proceedings of the 23rd international conference on computational linguistics. Association for Computational Linguistics, pages 340–348. Shima Gerani, Yashar Mehdad, Giuseppe Carenini, Raymond T Ng, and Bita Nejat. 2014. Abstractive summarization of product reviews using discourse structure. In EMNLP. pages 1602–1613
+
+[58] 1705.05172v1_0213 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1705.05172v1.pdf | lang=en
+. This involves all aspects of RL in a social context, i.e. robots learning from human demonstration (LfD) (Argall et al, 2009), learning from human feedback (possibly emotional (Broekens, 2007)), human emotions influencing agent emotions, and agent emotions communicating internal processes back to humans. From an aﬀective modelling perspective, it is promising to see how a cognitive theory like appraisal theory turns out to be well-applicable to MDP settings
+
+[59] 1705.05172v1_0024 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\1705.05172v1.pdf | lang=en
+4 Moerland et al. in the ongoing debate about which emotions should be included. The number of emotions to be included ranges from 2 to 18, see Calvo et al (2014). Dimensional emotion theory (Russell, 1978) assumes an underlying aﬀective space. This space involves at least two dimensions; usually valence (i.e. positive/negative evaluation) and arousal (i.e. activation level) (Russell and Barrett, 1999). For example, fear is a highly arousing and negative aﬀective state
+
+[60] 2311.17771v1_0082 | C:\Users\birca\OneDrive\Desktop\AcademIQ\AcademIQ\data\raw\2311.17771v1.pdf | lang=en
+. . . , B do: ▷Greedy Search 12: t ←0 13: D′ n ←Dn \ πbest[b] 14: while t < T do: 15: s∗←arg max s∈D′n cos sim(eπbest[b]∪{s}, ˆc) 16: π′ best[b] ←πbest[b] ∪{s∗} 17: if length(π′ best[b]) ≤ℓthen: 18: πbest[b] ←π′ best[b] 19: t ←0 20: else: 21: t ←t + 1 22: end if 23: D′ n ←D′ n \ {s∗} 24: end while 25: end for 26: return S ←highest-scored state in πbest B Datasets We now describe each of the datasets used for evaluation and explain how we have adapted CrossSum for the task of MDS

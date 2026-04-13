@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AcademIQ — Hybrid RAG</title>
+    <meta name="description" content="AcademIQ — Dense + BM25 + RRF Hybrid RAG ile akademik PDF soru-cevap ve özetleme." />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <div class="badge">Hybrid RAG</div>
+        <h1>AcademIQ</h1>
+        <p class="subtitle">
+          Akademik PDF’ler için Dense (FAISS) + Sparse (BM25) + RRF fusion ile retrieval ve (opsiyonel) LLM tabanlı cevap üretimi.
+        </p>
+      </header>
+
+      <section class="grid">
+        <div class="card">
+          <h2>Repo</h2>
+          <p>Kurulum, pipeline ve metrikler için README’ye bak.</p>
+          <a class="btn" href="https://github.com/bircany/AkademIQ" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+
+        <div class="card">
+          <h2>Demo</h2>
+          <p>Streamlit arayüzü ile PDF yükleyip soru sor / özet çıkar.</p>
+          <p class="muted">Not: Streamlit/FAISS backend’i Vercel’de değil, ayrı bir host’ta çalıştırman önerilir.</p>
+          <div class="row">
+            <span class="pill">Backend URL</span>
+            <span class="muted">README’de “Deploy” bölümüne ekle</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Öne Çıkanlar</h2>
+          <ul>
+            <li>Retrieval modları: dense / lexical / hybrid (RRF)</li>
+            <li>TR/EN index ayrımı</li>
+            <li>MRR, Hit@K, Recall@K, NDCG@5, MAP@5</li>
+            <li>Manual eval builder (Streamlit)</li>
+          </ul>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span class="muted">© AcademIQ</span>
+      </footer>
+    </main>
+  </body>
+</html>
+
